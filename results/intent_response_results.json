@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:23:43.051336+00:00",
+  "generated_at": "2026-11-29T16:56:11.415436+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -400,6 +400,16 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf 3webseiten.de gestolpert. Du beschreibst dort sinngemäß: 3webseiten.de\nhttps://3webseiten.de › de › blog › google-maps-ranking-verbessern\nGoogle Maps Ranking verbessern: 10 Maßnahmen für Betriebe\n\n18. Aug. 2026 · Wir erklären, wie Google die Reihenfolge in der Kartensuche bestimmt, und zeigen 10 konkrete Maßnahmen, mit …\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-11-27T22:42:08.488057+00:00"
+    },
+    {
+      "signal_id": "intent-e63e951d2c0910eb",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "de.fiverr.com",
+      "source_url": "https://de.fiverr.com/hire/google-maps",
+      "draft": "Hallo, ich bin über deinen Beitrag auf de.fiverr.com gestolpert. Du beschreibst dort sinngemäß: Fiverr\nhttps://de.fiverr.com › hire › google-maps\nGoogle Maps Freelancer finden | Fiverr\n\nEntdecke unsere Experten, die dein Unternehmensprofil auf Google Maps optimieren – für mehr Sichtbarkeit bei lokalen …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-11-29T16:56:11.415436+00:00"
     }
   ]
 }

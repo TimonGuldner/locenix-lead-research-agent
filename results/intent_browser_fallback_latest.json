@@ -1,14 +1,14 @@
 {
   "state": {
     "agent": "AGENT_15A_BROWSER_FALLBACK",
-    "last_run_at": "2026-11-29T07:23:32.182973+00:00",
-    "status": "OK",
-    "signals_added": 0,
+    "last_run_at": "2026-11-29T16:56:02.058587+00:00",
+    "status": "PARTIAL",
+    "signals_added": 1,
     "stale_signals_removed": 0,
-    "pages_checked": 8,
+    "pages_checked": 7,
     "blocked_pages": 0,
     "human_action_required": 0,
-    "errors": 0,
+    "errors": 1,
     "learning_config_used": true,
     "queries_planned": 8,
     "blocked_domains_learned": 0
@@ -23,7 +23,32 @@
     "site:freelancermap.de \"Local SEO\"",
     "site:reddit.com \"Google Unternehmensprofil\" Deutschland"
   ],
-  "added": [],
+  "added": [
+    {
+      "signal_id": "intent-e63e951d2c0910eb",
+      "source": "de.fiverr.com",
+      "source_url": "https://de.fiverr.com/hire/google-maps",
+      "title": "Google Maps Freelancer finden | Fiverr",
+      "snippet": "Fiverr\nhttps://de.fiverr.com › hire › google-maps\nGoogle Maps Freelancer finden | Fiverr\n\nEntdecke unsere Experten, die dein Unternehmensprofil auf Google Maps optimieren – für mehr Sichtbarkeit bei lokalen …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 2,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-11-29T16:56:02.058587+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    }
+  ],
   "blockers": [],
-  "errors": []
+  "errors": [
+    {
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=%22Local%20SEO%22%20Projekt%20Deutschland%20Freelancer\nCall log:\n  - navigating to \"https://www.bing.com/search?q=%22Local%20SEO%22%20Projekt%20Deutschland%20Freelancer\", waiting until \"domcontentloaded\"\n"
+    }
+  ]
 }

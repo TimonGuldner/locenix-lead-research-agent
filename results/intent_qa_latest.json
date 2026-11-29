@@ -1,43 +1,18 @@
 {
   "state": {
     "agent": "AGENT_15B_INTENT_QA",
-    "last_run_at": "2026-11-29T07:23:35.932956+00:00",
+    "last_run_at": "2026-11-29T16:56:08.692016+00:00",
     "pending": 0,
-    "hot": 36,
+    "hot": 37,
     "warm": 4,
     "watch": 0,
     "rejected": 4,
     "airtable_created": 0,
     "airtable_updated": 0,
     "quarantined": 4,
-    "errors": 41
+    "errors": 42
   },
   "qualified": [
-    {
-      "signal_id": "intent-59c327811eaffb64",
-      "source": "optiphin.de",
-      "source_url": "https://www.optiphin.de/leistungen/local-seo-freelancer/",
-      "title": "Local SEO Freelancer – nachhaltige lokale Sichtbarkeit | Optiphin",
-      "snippet": "optiphin.de\nhttps://www.optiphin.de › leistungen › local-seo-freelancer\nLocal SEO Freelancer – nachhaltige lokale Sichtbarkeit | Optiphin\n\nDu bist auf der Suche nach einem Local SEO-Freelancer mit Expertise, der deine Sichtbarkeit für lokale Suchanfragen steigert? …",
-      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-      "raw_score": 4,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 2,
-        "active_intent_hits": 2,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-09-14T04:54:47.833339+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true,
-      "tier": "HOT",
-      "intent_score": 100,
-      "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
-      "airtable_record_id": "rec0J0O5zaEWcUiZE",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "signal_id": "intent-8dad94b0095cbb47",
       "source": "softwareu.de",
@@ -59,7 +34,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "rect1kTCLgXadaaxU",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -84,7 +59,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "rechrRC7pqsRJ0GIC",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -109,7 +84,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "recHmHO96jnXrttDs",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -134,7 +109,7 @@
       "tier": "WARM",
       "intent_score": 95,
       "qa_reason": "Relevant marketplace/project listing; explicit demand language is weak in extracted text.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "recFjnmMUoDfUDdq3",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -159,7 +134,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "rec5NghAj26DVJSxj",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -184,7 +159,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "recF8AmsNoZQRrPxe",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -209,7 +184,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": "rec09tyaxyfRiFhpt",
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -234,7 +209,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -259,7 +234,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -284,7 +259,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -309,7 +284,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -334,7 +309,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -359,7 +334,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -384,7 +359,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -409,7 +384,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -434,7 +409,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -459,7 +434,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -484,7 +459,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -509,7 +484,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -534,7 +509,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -559,7 +534,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -584,7 +559,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -609,7 +584,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     },
@@ -634,7 +609,32 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-29T07:23:35.932956+00:00",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
+      "airtable_record_id": null,
+      "airtable_error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "signal_id": "intent-e63e951d2c0910eb",
+      "source": "de.fiverr.com",
+      "source_url": "https://de.fiverr.com/hire/google-maps",
+      "title": "Google Maps Freelancer finden | Fiverr",
+      "snippet": "Fiverr\nhttps://de.fiverr.com › hire › google-maps\nGoogle Maps Freelancer finden | Fiverr\n\nEntdecke unsere Experten, die dein Unternehmensprofil auf Google Maps optimieren – für mehr Sichtbarkeit bei lokalen …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 2,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-11-29T16:56:02.058587+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true,
+      "tier": "HOT",
+      "intent_score": 100,
+      "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
+      "qa_at": "2026-11-29T16:56:08.692016+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 429: Too Many Requests"
     }

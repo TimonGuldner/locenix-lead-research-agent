@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15D_INTENT_RESPONSE",
-    "last_run_at": "2026-11-29T16:56:11.415436+00:00",
+    "last_run_at": "2026-11-30T00:10:56.975556+00:00",
     "prepared": 41,
-    "new_prepared": 1,
+    "new_prepared": 0,
     "pending": 0,
     "sent": 0,
     "errors": 0,

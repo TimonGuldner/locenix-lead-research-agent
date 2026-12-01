@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-01T03:49:42.023976+00:00",
+  "last_run_at": "2026-12-01T22:08:46.677326+00:00",
   "department_status": "BLOCKED",
   "next_agent": null,
   "reason": "Airtable sync has errors; downstream work is paused.",
@@ -26,5 +26,5 @@
   "email_trial_interest": 0,
   "email_human_reviews_required": 0,
   "email_errors": 0,
-  "email_last_run_at": "2026-12-01T03:49:08.280114+00:00"
+  "email_last_run_at": "2026-12-01T22:08:11.133715+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:29:29.893375+00:00",
+  "generated_at": "2026-12-01T10:53:44.680885+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -71,7 +71,7 @@
       "tier": "REJECT",
       "intent_score": 0,
       "qa_reason": "Quarantined after hardened browser-fallback validation; prior search result was not a verified opportunity.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recKCoJ0M9biMYFgV",
       "quarantined": true,
       "airtable_error": "HTTP Error 429: Too Many Requests"
@@ -92,7 +92,7 @@
       "tier": "REJECT",
       "intent_score": 0,
       "qa_reason": "Quarantined after hardened browser-fallback validation; prior search result was not a verified opportunity.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recdMOIiK8tKSTBCL",
       "quarantined": true,
       "airtable_error": "HTTP Error 429: Too Many Requests"
@@ -113,7 +113,7 @@
       "tier": "REJECT",
       "intent_score": 0,
       "qa_reason": "Quarantined after hardened browser-fallback validation; prior search result was not a verified opportunity.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recf8hKuR6ZUMW7q7",
       "quarantined": true,
       "airtable_error": "HTTP Error 429: Too Many Requests"
@@ -134,7 +134,7 @@
       "tier": "REJECT",
       "intent_score": 0,
       "qa_reason": "Quarantined after hardened browser-fallback validation; prior search result was not a verified opportunity.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "reck6F7I6pAlvyRZD",
       "quarantined": true,
       "airtable_error": "HTTP Error 429: Too Many Requests"
@@ -160,9 +160,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recw32KEKvnCOivqK",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-1a64f0f7eecea5df",
@@ -185,9 +185,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recg4YQUZH2YBxO6G",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-2011b4a6ecb7adae",
@@ -210,9 +210,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recUMZV7RBm03WDny",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-2d262a0f2b2d9bd4",
@@ -235,9 +235,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recV7bt1WiLWOjESL",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-bcbc1f7a5e477b76",
@@ -260,9 +260,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recFzvQpJYoQtP4ir",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-72356faa6df8e726",
@@ -285,9 +285,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recXcaIl1tijNXhOQ",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-597644a0bdf58703",
@@ -310,9 +310,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recNir2DokJY579ua",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-014890ef2627ed38",
@@ -335,9 +335,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recEIGbo1kYt2F99M",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-831983a748b2ab68",
@@ -360,9 +360,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recJCTqyHF88uttGs",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-e4535c08a79d6e21",
@@ -385,9 +385,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recfihKJ5MHAstGaf",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-75380c82bceafb1e",
@@ -410,9 +410,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rec2WER2V7LiyfpuM",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-d665286f0debdc3e",
@@ -435,9 +435,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rec0wucYBiMbf921n",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-59c327811eaffb64",
@@ -460,9 +460,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rec0J0O5zaEWcUiZE",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-8dad94b0095cbb47",
@@ -485,9 +485,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rect1kTCLgXadaaxU",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-c47f0ef59137f521",
@@ -510,9 +510,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rechrRC7pqsRJ0GIC",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-57a7954d9623960a",
@@ -535,9 +535,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recHmHO96jnXrttDs",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-72c86ea922186325",
@@ -560,9 +560,9 @@
       "tier": "WARM",
       "intent_score": 95,
       "qa_reason": "Relevant marketplace/project listing; explicit demand language is weak in extracted text.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recFjnmMUoDfUDdq3",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-5c6c585d4e8a1789",
@@ -585,9 +585,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rec5NghAj26DVJSxj",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-f198ac762f25f40f",
@@ -610,9 +610,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "recF8AmsNoZQRrPxe",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-abc58def3a39240a",
@@ -635,9 +635,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": "rec09tyaxyfRiFhpt",
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-50079493313235c6",
@@ -660,9 +660,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-8e947ff0a996193b",
@@ -685,9 +685,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-f523edb55867f5da",
@@ -710,9 +710,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-101027f6807682b5",
@@ -735,9 +735,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-9d819847dfcebdda",
@@ -760,9 +760,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-261114290091608d",
@@ -785,9 +785,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-c669af4db4280647",
@@ -810,9 +810,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-92f337d25893bfc6",
@@ -835,9 +835,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-821b58156e451307",
@@ -860,9 +860,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-b9faa1396e403481",
@@ -885,9 +885,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-2c0efdf28f300242",
@@ -910,9 +910,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-8b631a387b3d3477",
@@ -935,9 +935,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-79d2b059915fff16",
@@ -960,9 +960,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-4adc9ffca5846c2e",
@@ -985,9 +985,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-890843ad0c5696a8",
@@ -1010,9 +1010,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-3e598a5ae1405c06",
@@ -1035,9 +1035,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-a6eb79d1e3407f05",
@@ -1060,9 +1060,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
     {
       "signal_id": "intent-e63e951d2c0910eb",
@@ -1085,9 +1085,9 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2026-11-30T21:29:29.893375+00:00",
+      "qa_at": "2026-12-01T10:53:44.680885+00:00",
       "airtable_record_id": null,
-      "airtable_error": "HTTP Error 429: Too Many Requests"
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
     }
   ]
 }

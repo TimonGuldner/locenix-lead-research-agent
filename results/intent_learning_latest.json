@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-11-30T21:29:42.426366+00:00",
-    "status": "PARTIAL",
-    "learning_run_count": 295,
+    "last_run_at": "2026-12-01T10:54:32.113518+00:00",
+    "status": "OK",
+    "learning_run_count": 296,
     "evaluated_opportunities": 41,
     "queries_learned": 5,
     "sources_learned": 24,
@@ -11,12 +11,12 @@
     "paused_queries": 0,
     "blocked_domains": 0,
     "provider_cooldowns": 2,
-    "errors": 1
+    "errors": 0
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-11-30T21:29:42.426366+00:00",
-    "learning_run_count": 295,
+    "generated_at": "2026-12-01T10:54:32.113518+00:00",
+    "learning_run_count": 296,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -62,16 +62,23 @@
     "paused_queries": [],
     "blocked_domains": [],
     "provider_policy": {
+      "duckduckgo": {
+        "fail_streak": 2,
+        "cooldown": false,
+        "probe_due": false,
+        "last_errors": 0,
+        "last_hits": 0
+      },
       "jina_search": {
         "fail_streak": 52,
         "cooldown": true,
         "probe_due": false,
-        "last_errors": 7,
+        "last_errors": 0,
         "last_hits": 0
       },
-      "duckduckgo": {
-        "fail_streak": 2,
-        "cooldown": false,
+      "reddit_api": {
+        "fail_streak": 52,
+        "cooldown": true,
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 0
@@ -82,13 +89,6 @@
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 3
-      },
-      "reddit_api": {
-        "fail_streak": 52,
-        "cooldown": true,
-        "probe_due": false,
-        "last_errors": 3,
-        "last_hits": 0
       }
     },
     "minimum_samples_before_pause": 5,
@@ -504,5 +504,5 @@
       }
     }
   },
-  "airtable_error": "HTTP Error 429: Too Many Requests"
+  "airtable_error": null
 }

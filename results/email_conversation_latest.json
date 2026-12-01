@@ -6,27 +6,35 @@
     "sender": "Timon Guldner <hello@locenix.com>",
     "reply_to": "hello@locenix.com",
     "auto_reply_enabled": true,
-    "received_scanned": 7,
+    "received_scanned": 3,
     "handled": 0,
-    "unmatched": 0,
-    "duplicates_skipped": 7,
+    "unmatched": 3,
+    "duplicates_skipped": 0,
     "errors": 0,
     "positive_replies": 0,
     "trial_interest": 0,
     "human_reviews_required": 0,
-    "processed_message_ids_total": 23,
-    "last_run_at": "2026-11-04T18:22:21.174680+00:00"
+    "processed_message_ids_total": 26,
+    "last_run_at": "2026-12-01T03:49:08.280114+00:00"
   },
   "handled": [],
-  "unmatched": [],
-  "duplicates": [
-    "<51ca9a38f39ab8dee50b96402308057eac66893b-20155512-110937460@google.com>",
-    "<1791544247067.7a8e90f6-ba4f-451a-abe8-ff1f75bc7bcd@bf58x.hubspotemail.net>",
-    "<1791803455858.24cfa7c3-7c9d-4274-9cad-2821c20fdbc6@bf58x.hubspotemail.net>",
-    "<7c26951d3d91d2e4382255acf0165bc2@2328.io>",
-    "<1793261042764.7d6d4c6a-2ed4-4fb5-82c0-a83e285310da@bf58x.hubspotemail.net>",
-    "<c0db97a2b06ca06529b6b162cde46619ac91e701-20409052-337030291@google.com>",
-    "<983b012b59586080f2c21f68878fa04a@2328.io>"
+  "unmatched": [
+    {
+      "message_id": "<8ddff7134e48c65178b3c1df579b3a8ba928db45-20155512-110937460@google.com>",
+      "from": "businessprofile-noreply@google.com",
+      "subject": "Leistungsbericht für Joey's Hausmeisterservice im Oktober 2026"
+    },
+    {
+      "message_id": "<ed2898a4dc6f087951ed07ad902d6c40@2328.io>",
+      "from": "marcel@2328.io",
+      "subject": "locenix.com"
+    },
+    {
+      "message_id": "<1795100392907.1b84e3b3-8e0d-4c3c-9bc8-11aa1a5b73ef@bf58x.hubspotemail.net>",
+      "from": "reddit-events@reddit.com",
+      "subject": "Get to know Reddit Ads in 30 minutes"
+    }
   ],
+  "duplicates": [],
   "errors": []
 }

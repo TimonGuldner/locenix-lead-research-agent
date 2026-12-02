@@ -1,9 +1,9 @@
 {
   "mode": "DRAFT_AND_AUTO_APPROVE",
-  "eligible_count": 0,
-  "stored_count": 0,
+  "eligible_count": 26,
+  "stored_count": 20,
   "error_count": 0,
   "errors": [],
   "sent_count": 0,
-  "last_run_at": "2026-11-30T18:59:24.185944+00:00"
+  "last_run_at": "2026-12-02T02:06:15.474662+00:00"
 }

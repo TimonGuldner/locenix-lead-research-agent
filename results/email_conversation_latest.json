@@ -8,27 +8,22 @@
     "auto_reply_enabled": true,
     "received_scanned": 4,
     "handled": 0,
-    "unmatched": 1,
-    "duplicates_skipped": 3,
+    "unmatched": 0,
+    "duplicates_skipped": 4,
     "errors": 0,
     "positive_replies": 0,
     "trial_interest": 0,
     "human_reviews_required": 0,
     "processed_message_ids_total": 27,
-    "last_run_at": "2026-12-01T22:08:11.133715+00:00"
+    "last_run_at": "2026-12-02T17:25:49.774427+00:00"
   },
   "handled": [],
-  "unmatched": [
-    {
-      "message_id": "<ef44ee87a6c16053487ee72f8f2d6e82a10f5ebb-20419513-337030291@google.com>",
-      "from": "google-noreply@google.com",
-      "subject": "Aktualisierte Informationen zur Personalisierung in Google Play und zum Google Play-Verlauf"
-    }
-  ],
+  "unmatched": [],
   "duplicates": [
     "<8ddff7134e48c65178b3c1df579b3a8ba928db45-20155512-110937460@google.com>",
     "<ed2898a4dc6f087951ed07ad902d6c40@2328.io>",
-    "<1795100392907.1b84e3b3-8e0d-4c3c-9bc8-11aa1a5b73ef@bf58x.hubspotemail.net>"
+    "<1795100392907.1b84e3b3-8e0d-4c3c-9bc8-11aa1a5b73ef@bf58x.hubspotemail.net>",
+    "<ef44ee87a6c16053487ee72f8f2d6e82a10f5ebb-20419513-337030291@google.com>"
   ],
   "errors": []
 }

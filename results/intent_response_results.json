@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:55:23.891807+00:00",
+  "generated_at": "2026-12-03T15:03:27.008611+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -410,6 +410,16 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf de.fiverr.com gestolpert. Du beschreibst dort sinngemäß: Fiverr\nhttps://de.fiverr.com › hire › google-maps\nGoogle Maps Freelancer finden | Fiverr\n\nEntdecke unsere Experten, die dein Unternehmensprofil auf Google Maps optimieren – für mehr Sichtbarkeit bei lokalen …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-11-29T16:56:11.415436+00:00"
+    },
+    {
+      "signal_id": "intent-6c26b8d62266ce62",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "localseo-freelancer.de",
+      "source_url": "https://localseo-freelancer.de/",
+      "draft": "Hallo, ich bin über deinen Beitrag auf localseo-freelancer.de gestolpert. Du beschreibst dort sinngemäß: localseo-freelancer.de\nhttps://localseo-freelancer.de\nLocal SEO Freelancer – mehr lokale Kunden gewinnen\n\nMehr lokale Sichtbarkeit und neue Kunden für Arztpraxen, Immobilienmakler und Betriebe: Local SEO vom Freelancer – persönlich …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-03T15:03:27.008611+00:00"
     }
   ]
 }

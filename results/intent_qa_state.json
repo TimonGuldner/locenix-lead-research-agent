@@ -1,13 +1,13 @@
 {
   "agent": "AGENT_15B_INTENT_QA",
-  "last_run_at": "2026-12-02T10:54:28.260830+00:00",
+  "last_run_at": "2026-12-03T15:02:46.916572+00:00",
   "pending": 0,
-  "hot": 37,
+  "hot": 38,
   "warm": 4,
   "watch": 0,
   "rejected": 4,
   "airtable_created": 0,
   "airtable_updated": 4,
   "quarantined": 4,
-  "errors": 38
+  "errors": 39
 }

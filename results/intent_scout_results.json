@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-02T10:54:22.585758+00:00",
+  "generated_at": "2026-12-03T15:02:40.073621+00:00",
   "signals": [
+    {
+      "signal_id": "intent-6c26b8d62266ce62",
+      "source": "localseo-freelancer.de",
+      "source_url": "https://localseo-freelancer.de/",
+      "title": "Local SEO Freelancer – mehr lokale Kunden gewinnen",
+      "snippet": "localseo-freelancer.de\nhttps://localseo-freelancer.de\nLocal SEO Freelancer – mehr lokale Kunden gewinnen\n\nMehr lokale Sichtbarkeit und neue Kunden für Arztpraxen, Immobilienmakler und Betriebe: Local SEO vom Freelancer – persönlich …Mehr lesen",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 2,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-03T15:02:40.073621+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-e63e951d2c0910eb",
       "source": "de.fiverr.com",

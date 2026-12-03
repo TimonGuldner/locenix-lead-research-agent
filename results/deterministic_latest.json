@@ -4,8 +4,8 @@
   "rejected_count": 24,
   "inspected": 24,
   "state": {
-    "query_cursor": 459,
-    "runs": 153,
+    "query_cursor": 462,
+    "runs": 154,
     "lead_count": 203,
     "target_leads": 999999999,
     "last_accepted": 0,

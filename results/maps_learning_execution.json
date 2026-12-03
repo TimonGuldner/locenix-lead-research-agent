@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 121,
-  "focus": "industry_exploitation",
+  "learning_run_count": 122,
+  "focus": "city_exploitation",
   "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Luebeck",
-    "Mainz",
-    "Oberhausen"
+    "Muenchen"
   ],
   "selected_industries": [
-    "Tierarzt"
+    "Barbershop",
+    "Dachdecker",
+    "Elektriker"
   ],
   "selected_pairs": [
     {
-      "city": "Luebeck",
-      "industry": "Tierarzt",
-      "query": "Tierarzt Luebeck"
+      "city": "Muenchen",
+      "industry": "Barbershop",
+      "query": "Barbershop Muenchen"
     },
     {
-      "city": "Mainz",
-      "industry": "Tierarzt",
-      "query": "Tierarzt Mainz"
+      "city": "Muenchen",
+      "industry": "Dachdecker",
+      "query": "Dachdecker Muenchen"
     },
     {
-      "city": "Oberhausen",
-      "industry": "Tierarzt",
-      "query": "Tierarzt Oberhausen"
+      "city": "Muenchen",
+      "industry": "Elektriker",
+      "query": "Elektriker Muenchen"
     }
   ],
   "queries_per_run": 3

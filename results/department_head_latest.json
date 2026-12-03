@@ -1,7 +1,7 @@
 {
   "manager": "LOCENIX_GROWTH_MANAGER_V4_DAILY_OUTBOUND_ACCOUNTABILITY",
   "mode": "SUPERVISE_AND_DISPATCH",
-  "generated_at": "2026-12-03T07:02:34.922621+00:00",
+  "generated_at": "2026-12-03T18:59:30.274764+00:00",
   "department_status": "BLOCKED",
   "metrics": {
     "lead_count": 203,
@@ -11,13 +11,13 @@
     "qa_processed_count": 183,
     "research_unqa": 0,
     "maps_learning_available": true,
-    "maps_learning_status": "PARTIAL",
-    "maps_learning_runs": 121,
+    "maps_learning_status": "OK",
+    "maps_learning_runs": 122,
     "maps_learning_evaluated": 203,
     "maps_learning_downstream_evidence": 183,
     "maps_learning_recommended_industry": "Tierarzt",
     "maps_learning_recommended_city": "Muenchen",
-    "maps_learning_errors": 1,
+    "maps_learning_errors": 0,
     "qa_remaining": 0,
     "qa_final_a": 64,
     "qa_final_b": 115,
@@ -70,14 +70,14 @@
     "email_daily_gap": 5,
     "email_agent_available": true,
     "email_auto_reply_enabled": true,
-    "email_received_scanned": 4,
+    "email_received_scanned": 5,
     "email_handled": 0,
-    "email_unmatched": 0,
+    "email_unmatched": 1,
     "email_errors": 0,
     "email_positive_replies": 0,
     "email_trial_interest": 0,
     "email_human_reviews_required": 0,
-    "email_last_run_at": "2026-12-02T17:25:49.774427+00:00",
+    "email_last_run_at": "2026-12-03T18:58:59.517489+00:00",
     "departments_total": 1,
     "departments_proposed": 0,
     "agents_total": 10,
@@ -96,13 +96,13 @@
   "learning": {
     "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
     "available": true,
-    "status": "PARTIAL",
-    "learning_runs": 121,
+    "status": "OK",
+    "learning_runs": 122,
     "research_leads_evaluated": 203,
     "leads_with_downstream_evidence": 183,
     "recommended_industry": "Tierarzt",
     "recommended_city": "Muenchen",
-    "errors": 1
+    "errors": 0
   },
   "channels": {
     "email": {
@@ -118,7 +118,7 @@
       "trial_interest": 0,
       "human_reviews_required": 0,
       "errors": 0,
-      "last_run_at": "2026-12-02T17:25:49.774427+00:00"
+      "last_run_at": "2026-12-03T18:58:59.517489+00:00"
     }
   },
   "departments": [

@@ -1,14 +1,14 @@
 {
   "state": {
     "agent": "AGENT_15A_BROWSER_FALLBACK",
-    "last_run_at": "2026-12-03T15:02:40.073621+00:00",
-    "status": "PARTIAL",
-    "signals_added": 1,
+    "last_run_at": "2026-12-04T08:56:45.300972+00:00",
+    "status": "OK",
+    "signals_added": 0,
     "stale_signals_removed": 0,
-    "pages_checked": 7,
+    "pages_checked": 8,
     "blocked_pages": 0,
     "human_action_required": 0,
-    "errors": 1,
+    "errors": 0,
     "learning_config_used": true,
     "queries_planned": 8,
     "blocked_domains_learned": 0
@@ -23,32 +23,7 @@
     "site:freelancermap.de \"Local SEO\"",
     "site:reddit.com \"Google Unternehmensprofil\" Deutschland"
   ],
-  "added": [
-    {
-      "signal_id": "intent-6c26b8d62266ce62",
-      "source": "localseo-freelancer.de",
-      "source_url": "https://localseo-freelancer.de/",
-      "title": "Local SEO Freelancer – mehr lokale Kunden gewinnen",
-      "snippet": "localseo-freelancer.de\nhttps://localseo-freelancer.de\nLocal SEO Freelancer – mehr lokale Kunden gewinnen\n\nMehr lokale Sichtbarkeit und neue Kunden für Arztpraxen, Immobilienmakler und Betriebe: Local SEO vom Freelancer – persönlich …Mehr lesen",
-      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-      "raw_score": 3,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 2,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-12-03T15:02:40.073621+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    }
-  ],
+  "added": [],
   "blockers": [],
-  "errors": [
-    {
-      "query": "site:reddit.com \"Google Unternehmensprofil\" Deutschland",
-      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=site%3Areddit.com%20%22Google%20Unternehmensprofil%22%20Deutschland\nCall log:\n  - navigating to \"https://www.bing.com/search?q=site%3Areddit.com%20%22Google%20Unternehmensprofil%22%20Deutschland\", waiting until \"domcontentloaded\"\n"
-    }
-  ]
+  "errors": []
 }

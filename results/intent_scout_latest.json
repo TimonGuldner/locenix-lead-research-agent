@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-03T15:02:39.517964+00:00",
-    "signals_found": 41,
+    "last_run_at": "2026-12-04T08:56:43.778516+00:00",
+    "signals_found": 42,
     "new_signals": 0,
-    "unreviewed": 41,
+    "unreviewed": 42,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -34,6 +34,7 @@
       "freelancermap.de",
       "janphilipps.de",
       "local-seo-freelancer.de",
+      "localseo-freelancer.de",
       "lokando24.de",
       "optiphin.de",
       "sellwerk.de",
@@ -57,6 +58,25 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-6c26b8d62266ce62",
+      "source": "localseo-freelancer.de",
+      "source_url": "https://localseo-freelancer.de/",
+      "title": "Local SEO Freelancer – mehr lokale Kunden gewinnen",
+      "snippet": "localseo-freelancer.de\nhttps://localseo-freelancer.de\nLocal SEO Freelancer – mehr lokale Kunden gewinnen\n\nMehr lokale Sichtbarkeit und neue Kunden für Arztpraxen, Immobilienmakler und Betriebe: Local SEO vom Freelancer – persönlich …Mehr lesen",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 2,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-03T15:02:40.073621+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-e63e951d2c0910eb",
       "source": "de.fiverr.com",
@@ -507,25 +527,6 @@
         "relevance_hits": 3,
         "active_intent_hits": 0,
         "marketplace_listing": true
-      },
-      "detected_at": "2026-09-16T18:12:08.572121+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-5c6c585d4e8a1789",
-      "source": "business.google.com",
-      "source_url": "https://business.google.com/de/business-profile/",
-      "title": "Bei Google gelistet werden – Google Unternehmensprofil",
-      "snippet": "Vibgyor Photos\nhttps://business.google.com › de › business-profile\nBei Google gelistet werden – Google Unternehmensprofil\n\nSie selbst bestimmen, wie Ihr kostenloses Unternehmensprofil in der Google Suche und auf Google Maps präsentiert wird. Sie …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 3,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 2,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
       },
       "detected_at": "2026-09-16T18:12:08.572121+00:00",
       "review_status": "PENDING_QA",

@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-  "generated_at": "2026-12-03T15:03:27.063094+00:00",
-  "learning_run_count": 298,
+  "generated_at": "2026-12-04T08:57:47.449623+00:00",
+  "learning_run_count": 299,
   "mode": "SAFE_OUTCOME_LEARNING",
   "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
   "query_weights": {
@@ -48,16 +48,16 @@
   "paused_queries": [],
   "blocked_domains": [],
   "provider_policy": {
-    "duckduckgo": {
-      "fail_streak": 2,
-      "cooldown": false,
+    "jina_search": {
+      "fail_streak": 52,
+      "cooldown": true,
       "probe_due": false,
       "last_errors": 0,
       "last_hits": 0
     },
-    "jina_search": {
-      "fail_streak": 52,
-      "cooldown": true,
+    "duckduckgo": {
+      "fail_streak": 2,
+      "cooldown": false,
       "probe_due": false,
       "last_errors": 0,
       "last_hits": 0

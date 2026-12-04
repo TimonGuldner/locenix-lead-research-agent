@@ -8,28 +8,23 @@
     "auto_reply_enabled": true,
     "received_scanned": 5,
     "handled": 0,
-    "unmatched": 1,
-    "duplicates_skipped": 4,
+    "unmatched": 0,
+    "duplicates_skipped": 5,
     "errors": 0,
     "positive_replies": 0,
     "trial_interest": 0,
     "human_reviews_required": 0,
     "processed_message_ids_total": 28,
-    "last_run_at": "2026-12-03T18:58:59.517489+00:00"
+    "last_run_at": "2026-12-04T09:52:30.495020+00:00"
   },
   "handled": [],
-  "unmatched": [
-    {
-      "message_id": "<7fc51e73d4bb287d7169a4d9fc322f3b3a087b6c-20428653-337030291@google.com>",
-      "from": "google-noreply@google.com",
-      "subject": "Neue Datenschutzeinstellungen für Suchdienste"
-    }
-  ],
+  "unmatched": [],
   "duplicates": [
     "<8ddff7134e48c65178b3c1df579b3a8ba928db45-20155512-110937460@google.com>",
     "<ed2898a4dc6f087951ed07ad902d6c40@2328.io>",
     "<1795100392907.1b84e3b3-8e0d-4c3c-9bc8-11aa1a5b73ef@bf58x.hubspotemail.net>",
-    "<ef44ee87a6c16053487ee72f8f2d6e82a10f5ebb-20419513-337030291@google.com>"
+    "<ef44ee87a6c16053487ee72f8f2d6e82a10f5ebb-20419513-337030291@google.com>",
+    "<7fc51e73d4bb287d7169a4d9fc322f3b3a087b6c-20428653-337030291@google.com>"
   ],
   "errors": []
 }

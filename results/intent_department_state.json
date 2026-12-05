@@ -1,8 +1,8 @@
 {
-  "last_run_at": "2026-12-04T19:03:26.488778+00:00",
+  "last_run_at": "2026-12-05T02:27:08.540100+00:00",
   "department_status": "ATTENTION",
-  "next_agent": "intent_qa",
-  "reason": "intent_qa reports unresolved errors and should be inspected before scaling.",
+  "next_agent": "intent_scout",
+  "reason": "intent_scout reports unresolved errors and should be inspected before scaling.",
   "signals_found": 46,
   "hot": 38,
   "warm": 4,
@@ -16,12 +16,12 @@
   "browser_fallback_added": 0,
   "browser_stale_removed": 0,
   "transport_errors_recovered": 0,
-  "learning_runs": 300,
+  "learning_runs": 301,
   "learning_queries": 5,
   "learning_sources": 25,
   "learning_boosted_queries": 5,
   "learning_paused_queries": 0,
-  "learning_provider_cooldowns": 0,
+  "learning_provider_cooldowns": 2,
   "human_action_required": 0,
-  "errors": 39
+  "errors": 51
 }

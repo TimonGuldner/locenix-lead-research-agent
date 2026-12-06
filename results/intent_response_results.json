@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:14:50.992800+00:00",
+  "generated_at": "2026-12-06T13:28:54.171449+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -420,6 +420,26 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf localseo-freelancer.de gestolpert. Du beschreibst dort sinngemäß: localseo-freelancer.de\nhttps://localseo-freelancer.de\nLocal SEO Freelancer – mehr lokale Kunden gewinnen\n\nMehr lokale Sichtbarkeit und neue Kunden für Arztpraxen, Immobilienmakler und Betriebe: Local SEO vom Freelancer – persönlich …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-03T15:03:27.008611+00:00"
+    },
+    {
+      "signal_id": "intent-c365cbc7f9521a79",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "freelancer.com",
+      "source_url": "https://www.freelancer.com/projects/google-website-optimizer/google-business-profile-multilingual-seo",
+      "draft": "Hallo, ich bin über deinen Beitrag auf freelancer.com gestolpert. Du beschreibst dort sinngemäß: freelancer.com\nhttps://www.freelancer.com › ... › google-business-profile-multilingual-seo\nGoogle Business Profile & Multilingual SEO - Freelancer\n\nGoogle Business Profile Setup: Creating, verifying, and fully optimizing a Google Business Profile. (including accurate business …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-06T13:28:54.171449+00:00"
+    },
+    {
+      "signal_id": "intent-b15a0f9ab36b906a",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Google-Business-Profile-Optimization-Local-SEO-Specialist-Needed_~022125271728085130744/",
+      "draft": "Hallo, ich bin über deinen Beitrag auf upwork.com gestolpert. Du beschreibst dort sinngemäß: upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Google...\nGoogle Business Profile Optimization & Local SEO Specialist Needed …\n\nWe are looking for an experienced Local SEO specialist to optimize our Google Business Profile and improve our local search …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-06T13:28:54.171449+00:00"
     }
   ]
 }

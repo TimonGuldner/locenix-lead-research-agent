@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-06T03:14:19.318139+00:00",
+  "generated_at": "2026-12-06T13:28:01.193222+00:00",
   "signals": [
+    {
+      "signal_id": "intent-c365cbc7f9521a79",
+      "source": "freelancer.com",
+      "source_url": "https://www.freelancer.com/projects/google-website-optimizer/google-business-profile-multilingual-seo",
+      "title": "Google Business Profile & Multilingual SEO - Freelancer",
+      "snippet": "freelancer.com\nhttps://www.freelancer.com › ... › google-business-profile-multilingual-seo\nGoogle Business Profile & Multilingual SEO - Freelancer\n\nGoogle Business Profile Setup: Creating, verifying, and fully optimizing a Google Business Profile. (including accurate business …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 5,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 2,
+        "active_intent_hits": 1,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-06T13:28:01.193222+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-b15a0f9ab36b906a",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Google-Business-Profile-Optimization-Local-SEO-Specialist-Needed_~022125271728085130744/",
+      "title": "Google Business Profile Optimization & Local SEO Specialist Needed …",
+      "snippet": "upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Google...\nGoogle Business Profile Optimization & Local SEO Specialist Needed …\n\nWe are looking for an experienced Local SEO specialist to optimize our Google Business Profile and improve our local search …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 8,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 4,
+        "active_intent_hits": 2,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-06T13:28:01.193222+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-6c26b8d62266ce62",
       "source": "localseo-freelancer.de",

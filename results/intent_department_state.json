@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-05T21:55:12.617150+00:00",
+  "last_run_at": "2026-12-06T03:15:02.073926+00:00",
   "department_status": "ATTENTION",
   "next_agent": "intent_qa",
   "reason": "intent_qa reports unresolved errors and should be inspected before scaling.",
@@ -16,7 +16,7 @@
   "browser_fallback_added": 0,
   "browser_stale_removed": 0,
   "transport_errors_recovered": 0,
-  "learning_runs": 303,
+  "learning_runs": 304,
   "learning_queries": 5,
   "learning_sources": 25,
   "learning_boosted_queries": 5,

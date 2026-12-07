@@ -6,19 +6,25 @@
     "sender": "Timon Guldner <hello@locenix.com>",
     "reply_to": "hello@locenix.com",
     "auto_reply_enabled": true,
-    "received_scanned": 4,
+    "received_scanned": 5,
     "handled": 0,
-    "unmatched": 0,
+    "unmatched": 1,
     "duplicates_skipped": 4,
     "errors": 0,
     "positive_replies": 0,
     "trial_interest": 0,
     "human_reviews_required": 0,
-    "processed_message_ids_total": 28,
-    "last_run_at": "2026-12-06T23:01:48.073282+00:00"
+    "processed_message_ids_total": 29,
+    "last_run_at": "2026-12-07T04:14:03.541932+00:00"
   },
   "handled": [],
-  "unmatched": [],
+  "unmatched": [
+    {
+      "message_id": "<c48a2723ac625f22255e11b763aefc877bdad63f-20155512-110937460@google.com>",
+      "from": "businessprofile-noreply@google.com",
+      "subject": "Leistungsbericht für Joey's Hausmeisterservice im November 2026"
+    }
+  ],
   "duplicates": [
     "<ed2898a4dc6f087951ed07ad902d6c40@2328.io>",
     "<1795100392907.1b84e3b3-8e0d-4c3c-9bc8-11aa1a5b73ef@bf58x.hubspotemail.net>",

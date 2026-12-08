@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-08T05:01:55.446718+00:00",
+    "last_run_at": "2026-12-08T18:20:53.547714+00:00",
     "status": "OK",
-    "learning_run_count": 309,
+    "learning_run_count": 310,
     "evaluated_opportunities": 44,
     "queries_learned": 5,
     "sources_learned": 25,
@@ -15,8 +15,8 @@
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-08T05:01:55.446718+00:00",
-    "learning_run_count": 309,
+    "generated_at": "2026-12-08T18:20:53.547714+00:00",
+    "learning_run_count": 310,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -63,6 +63,13 @@
     "paused_queries": [],
     "blocked_domains": [],
     "provider_policy": {
+      "reddit_api": {
+        "fail_streak": 54,
+        "cooldown": true,
+        "probe_due": false,
+        "last_errors": 0,
+        "last_hits": 0
+      },
       "duckduckgo": {
         "fail_streak": 2,
         "cooldown": false,
@@ -70,7 +77,7 @@
         "last_errors": 0,
         "last_hits": 0
       },
-      "reddit_api": {
+      "jina_search": {
         "fail_streak": 54,
         "cooldown": true,
         "probe_due": false,
@@ -83,13 +90,6 @@
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 3
-      },
-      "jina_search": {
-        "fail_streak": 54,
-        "cooldown": true,
-        "probe_due": false,
-        "last_errors": 0,
-        "last_hits": 0
       }
     },
     "minimum_samples_before_pause": 5,

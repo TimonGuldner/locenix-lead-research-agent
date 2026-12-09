@@ -1,25 +1,15 @@
 {
   "state": {
     "agent": "AGENT_15D_INTENT_RESPONSE",
-    "last_run_at": "2026-12-08T18:20:53.475666+00:00",
-    "prepared": 44,
-    "new_prepared": 0,
+    "last_run_at": "2026-12-09T04:46:55.611367+00:00",
+    "prepared": 45,
+    "new_prepared": 1,
     "pending": 0,
     "sent": 0,
     "errors": 0,
     "mode": "DRAFT_ONLY"
   },
   "latest_drafts": [
-    {
-      "signal_id": "intent-8e947ff0a996193b",
-      "airtable_record_id": null,
-      "tier": "HOT",
-      "source": "derhuber.com",
-      "source_url": "https://derhuber.com/online-marketing/local-seo",
-      "draft": "Hallo, ich bin über deinen Beitrag auf derhuber.com gestolpert. Du beschreibst dort sinngemäß: derhuber.com\nhttps://derhuber.com › online-marketing › local-seo\nLocal SEO Freelancer statt Agentur | ab 129 €/Monat\n\nIch mache Local SEO als Freelancer: Website, Google-Unternehmensprofil und lokale Signale aus einer Hand, damit Kunden in …\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
-      "status": "DRAFTED",
-      "prepared_at": "2026-11-08T01:27:02.887117+00:00"
-    },
     {
       "signal_id": "intent-f523edb55867f5da",
       "airtable_record_id": null,
@@ -209,6 +199,16 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf upwork.com gestolpert. Du beschreibst dort sinngemäß: upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Google...\nGoogle Business Profile Optimization & Local SEO Specialist Needed …\n\nWe are looking for an experienced Local SEO specialist to optimize our Google Business Profile and improve our local search …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-06T13:28:54.171449+00:00"
+    },
+    {
+      "signal_id": "intent-41aa9c1417cdc6d4",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "seoagentur.de",
+      "source_url": "https://www.seoagentur.de/magazin/was-kostet-ein-google-unternehmensprofil/",
+      "draft": "Hallo, ich bin über deinen Beitrag auf seoagentur.de gestolpert. Du beschreibst dort sinngemäß: SEO Agentur München\nhttps://www.seoagentur.de › magazin › was-kostet-ein...\nWas kostet ein Google Unternehmensprofil? Preise 2026\n\n8. Sept. 2026 · Kurzantwort Ein Google Unternehmensprofil ist kostenlos. Das Anlegen, Bestätigen und Pflegen kostet weder eine …\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-09T04:46:55.611367+00:00"
     }
   ]
 }

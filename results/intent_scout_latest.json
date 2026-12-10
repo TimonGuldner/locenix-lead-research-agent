@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-09T04:46:18.280551+00:00",
-    "signals_found": 44,
+    "last_run_at": "2026-12-10T10:23:12.723763+00:00",
+    "signals_found": 45,
     "new_signals": 0,
-    "unreviewed": 44,
+    "unreviewed": 45,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -38,6 +38,7 @@
       "lokando24.de",
       "optiphin.de",
       "sellwerk.de",
+      "seoagentur.de",
       "seotariat.de",
       "serpworks.com",
       "softwareu.de",
@@ -58,6 +59,25 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-41aa9c1417cdc6d4",
+      "source": "seoagentur.de",
+      "source_url": "https://www.seoagentur.de/magazin/was-kostet-ein-google-unternehmensprofil/",
+      "title": "Was kostet ein Google Unternehmensprofil? Preise 2026",
+      "snippet": "SEO Agentur München\nhttps://www.seoagentur.de › magazin › was-kostet-ein...\nWas kostet ein Google Unternehmensprofil? Preise 2026\n\n8. Sept. 2026 · Kurzantwort Ein Google Unternehmensprofil ist kostenlos. Das Anlegen, Bestätigen und Pflegen kostet weder eine …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-09T04:46:19.081112+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-c365cbc7f9521a79",
       "source": "freelancer.com",
@@ -508,25 +528,6 @@
         "relevance_hits": 1,
         "active_intent_hits": 1,
         "marketplace_listing": false
-      },
-      "detected_at": "2026-09-16T18:12:08.572121+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-c47f0ef59137f521",
-      "source": "upwork.com",
-      "source_url": "https://www.upwork.com/freelance-jobs/apply/German-speaking-Closer-for-Website-Local-SEO-Services_~022070721622767286452/",
-      "title": "German-speaking Closer for Website & Local SEO Services",
-      "snippet": "Upwork\nhttps://www.upwork.com › freelance-jobs › apply › Germ…\nDieses Ergebnis übersetzen\nGerman-speaking Closer for Website & Local SEO Services\n\nGerman-Speaking Sales Caller / Closer for Warm Leads (Local SEO & Website Optimization) We are looking for a native German …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 4,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 1,
-        "marketplace_listing": true
       },
       "detected_at": "2026-09-16T18:12:08.572121+00:00",
       "review_status": "PENDING_QA",

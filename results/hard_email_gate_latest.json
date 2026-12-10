@@ -1,7 +1,7 @@
 {
   "state": {
     "agent": "LOCENIX_HARD_EMAIL_GATE_ENFORCER",
-    "last_run_at": "2026-12-10T04:36:33.452980+00:00",
+    "last_run_at": "2026-12-10T20:13:42.407748+00:00",
     "qualified_qa_total": 179,
     "downstream_email_qualified_total": 141,
     "email_missing_excluded_total": 38,

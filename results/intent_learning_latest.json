@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-12T14:47:20.524310+00:00",
+    "last_run_at": "2026-12-13T06:26:18.202070+00:00",
     "status": "OK",
-    "learning_run_count": 315,
-    "evaluated_opportunities": 45,
+    "learning_run_count": 316,
+    "evaluated_opportunities": 46,
     "queries_learned": 5,
     "sources_learned": 26,
     "boosted_queries": 5,
@@ -15,8 +15,8 @@
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-12T14:47:20.524310+00:00",
-    "learning_run_count": 315,
+    "generated_at": "2026-12-13T06:26:18.202070+00:00",
+    "learning_run_count": 316,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -71,16 +71,16 @@
         "last_errors": 0,
         "last_hits": 3
       },
-      "jina_search": {
-        "fail_streak": 55,
-        "cooldown": true,
+      "duckduckgo": {
+        "fail_streak": 2,
+        "cooldown": false,
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 0
       },
-      "duckduckgo": {
-        "fail_streak": 2,
-        "cooldown": false,
+      "jina_search": {
+        "fail_streak": 55,
+        "cooldown": true,
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 0
@@ -123,9 +123,9 @@
           "qualified_rate": 1.0
         },
         "\"Google Unternehmensprofil\" Freelancer Deutschland": {
-          "samples": 8,
-          "reward": 32.0,
-          "hot": 8,
+          "samples": 9,
+          "reward": 36.0,
+          "hot": 9,
           "warm": 0,
           "watch": 0,
           "reject": 0,
@@ -333,9 +333,9 @@
           "qualified_rate": 1.0
         },
         "support.google.com": {
-          "samples": 3,
-          "reward": 12.0,
-          "hot": 3,
+          "samples": 4,
+          "reward": 16.0,
+          "hot": 4,
           "warm": 0,
           "watch": 0,
           "reject": 0,
@@ -517,15 +517,15 @@
           "qualified_rate": 1.0
         },
         "cloud_browser_bing": {
-          "samples": 42,
-          "reward": 166.0,
-          "hot": 41,
+          "samples": 43,
+          "reward": 170.0,
+          "hot": 42,
           "warm": 1,
           "watch": 0,
           "reject": 0,
           "positive": 0,
           "negative": 0,
-          "avg_reward": 3.952,
+          "avg_reward": 3.953,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
         }

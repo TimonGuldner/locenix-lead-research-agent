@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-13T06:25:18.820794+00:00",
-    "signals_found": 45,
+    "last_run_at": "2026-12-13T23:46:18.096136+00:00",
+    "signals_found": 46,
     "new_signals": 0,
-    "unreviewed": 45,
+    "unreviewed": 46,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -59,6 +59,25 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-f832dad7c5f18e53",
+      "source": "support.google.com",
+      "source_url": "https://support.google.com/business/answer/9292476?hl=de-DE",
+      "title": "Google Unternehmensprofil – Zusatzbedingungen für Unternehmen",
+      "snippet": "Google Support\nhttps://support.google.com › business › answer\nGoogle Unternehmensprofil – Zusatzbedingungen für Unternehmen\n\n17. Juli 2025 · Darin ist festgelegt, was Sie von uns bei der Nutzung der Google Unternehmensprofil-Dienste erwarten können, wie …Mehr lesen\n\nFehlen: FreelancerMuss enthalten: Freelancer",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-13T06:25:19.915855+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-41aa9c1417cdc6d4",
       "source": "seoagentur.de",
@@ -511,25 +530,6 @@
         "marketplace_listing": false
       },
       "detected_at": "2026-09-21T12:46:26.959331+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-8dad94b0095cbb47",
-      "source": "softwareu.de",
-      "source_url": "https://softwareu.de/tutorials/local-seo-fuer-freelancer-deutschland-google-business-profile",
-      "title": "Local SEO Freelancer Deutschland | softwareu Tutorial | softwareu",
-      "snippet": "softwareu.de\nhttps://softwareu.de › tutorials › local-seo-fuer...\nLocal SEO Freelancer Deutschland | softwareu Tutorial | softwareu\n\nLocal-SEO-Anleitung für Freelancer und KMU in Deutschland mit Fokus auf Hamburg, Niedersachsen und Norddeutschland.",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 2,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-09-16T18:12:08.572121+00:00",
       "review_status": "PENDING_QA",
       "department": "intent_opportunity_acquisition",
       "browser_fallback": true

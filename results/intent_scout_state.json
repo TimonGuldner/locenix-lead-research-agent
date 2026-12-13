@@ -1,9 +1,9 @@
 {
   "agent": "AGENT_15A_INTENT_SCOUT",
-  "last_run_at": "2026-12-13T06:25:18.820794+00:00",
-  "signals_found": 45,
+  "last_run_at": "2026-12-13T23:46:18.096136+00:00",
+  "signals_found": 46,
   "new_signals": 0,
-  "unreviewed": 45,
+  "unreviewed": 46,
   "queries_run": 8,
   "errors": 0,
   "query_errors": [],

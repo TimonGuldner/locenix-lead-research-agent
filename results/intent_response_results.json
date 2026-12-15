@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:00:38.042973+00:00",
+  "generated_at": "2026-12-15T11:26:27.242913+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -460,6 +460,26 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf support.google.com gestolpert. Du beschreibst dort sinngemäß: Google Support\nhttps://support.google.com › business › answer\nGoogle Unternehmensprofil – Zusatzbedingungen für Unternehmen\n\n17. Juli 2025 · Darin ist festgelegt, was Sie von uns bei der Nutzung der Google Unternehmensprofil-Dienste erwarten können, wie …Mehr lesen\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-13T06:26:18.049612+00:00"
+    },
+    {
+      "signal_id": "intent-b6965934dc64641c",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "searchlab.nl",
+      "source_url": "https://searchlab.nl/de/statistiken/google-unternehmensprofil-statistiken-2026",
+      "draft": "Hallo, ich bin über deinen Beitrag auf searchlab.nl gestolpert. Du beschreibst dort sinngemäß: searchlab.nl\nhttps://searchlab.nl › de › statistiken\nGoogle Unternehmensprofil Statistiken 2026: Zahlen & Studien\n\n4. Dez. 2026 · Das Google Unternehmensprofil (früher Google My Business) ist für lokale Unternehmen der wichtigste kostenlose …\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-15T11:26:27.242913+00:00"
+    },
+    {
+      "signal_id": "intent-9b5c1e8fedf1df08",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "dosigny.com",
+      "source_url": "https://www.dosigny.com/blog/google-unternehmensprofil-2026-guide-lokale-kunden",
+      "draft": "Hallo, ich bin über deinen Beitrag auf dosigny.com gestolpert. Du beschreibst dort sinngemäß: dosigny.com\nhttps://www.dosigny.com › blog\nGoogle Unternehmensprofil 2026 Guide für lokale Kunden\n\n15. Juli 2026 · Bevor ein lokaler Kunde Ihre Website jemals sieht, sieht er etwas anderes: Ihr Google Unternehmensprofil. Die Karte …\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-15T11:26:27.242913+00:00"
     }
   ]
 }

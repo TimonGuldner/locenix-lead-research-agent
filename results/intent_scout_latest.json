@@ -1,71 +1,23 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-15T11:25:28.566953+00:00",
-    "signals_found": 46,
+    "last_run_at": "2026-12-16T05:56:11.127603+00:00",
+    "signals_found": 48,
     "new_signals": 0,
-    "unreviewed": 46,
-    "queries_run": 11,
-    "errors": 11,
-    "query_errors": [
-      {
-        "provider": "reddit_api",
-        "query": "Google Unternehmensprofil",
-        "error": "HTTP Error 403: Blocked"
-      },
-      {
-        "provider": "reddit_api",
-        "query": "Google Maps Local SEO",
-        "error": "HTTP Error 403: Blocked"
-      },
-      {
-        "provider": "reddit_api",
-        "query": "Google Business Profile",
-        "error": "HTTP Error 403: Blocked"
-      },
-      {
-        "provider": "jina_search",
-        "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-        "error": "HTTP Error 401: Unauthorized"
-      },
-      {
-        "provider": "jina_search",
-        "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-        "error": "HTTP Error 401: Unauthorized"
-      },
-      {
-        "provider": "jina_search",
-        "query": "\"Google Maps\" Ranking Hilfe Unternehmen Deutschland",
-        "error": "HTTP Error 401: Unauthorized"
-      },
-      {
-        "provider": "jina_search",
-        "query": "\"Google Business Profile\" German Local SEO freelancer job",
-        "error": "HTTP Error 401: Unauthorized"
-      },
-      {
-        "provider": "jina_search",
-        "query": "site:upwork.com/freelance-jobs \"Google Business Profile\" German",
-        "error": "HTTP Error 401: Unauthorized"
-      },
-      {
-        "provider": "jina_search",
-        "query": "site:upwork.com/freelance-jobs \"Local SEO\" Germany",
-        "error": "HTTP Error 401: Unauthorized"
-      },
-      {
-        "provider": "jina_search",
-        "query": "site:freelancermap.de \"Local SEO\"",
-        "error": "HTTP Error 401: Unauthorized"
-      }
-    ],
+    "unreviewed": 48,
+    "queries_run": 8,
+    "errors": 0,
+    "query_errors": [],
     "provider_hits": {
       "verified_seed": 3,
       "reddit_api": 0,
       "jina_search": 0,
       "duckduckgo": 0
     },
-    "providers_skipped_by_learning": [],
+    "providers_skipped_by_learning": [
+      "jina_search",
+      "reddit_api"
+    ],
     "learning_config_used": true,
     "sources": [
       "3webseiten.de",
@@ -76,6 +28,7 @@
       "cities.google",
       "de.fiverr.com",
       "derhuber.com",
+      "dosigny.com",
       "drautomation.de",
       "drweb.de",
       "freelancer.com",
@@ -85,6 +38,7 @@
       "localseo-freelancer.de",
       "lokando24.de",
       "optiphin.de",
+      "searchlab.nl",
       "sellwerk.de",
       "seoagentur.de",
       "seotariat.de",
@@ -107,6 +61,44 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-b6965934dc64641c",
+      "source": "searchlab.nl",
+      "source_url": "https://searchlab.nl/de/statistiken/google-unternehmensprofil-statistiken-2026",
+      "title": "Google Unternehmensprofil Statistiken 2026: Zahlen & Studien",
+      "snippet": "searchlab.nl\nhttps://searchlab.nl › de › statistiken\nGoogle Unternehmensprofil Statistiken 2026: Zahlen & Studien\n\n4. Dez. 2026 · Das Google Unternehmensprofil (früher Google My Business) ist für lokale Unternehmen der wichtigste kostenlose …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-15T11:25:32.348250+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-9b5c1e8fedf1df08",
+      "source": "dosigny.com",
+      "source_url": "https://www.dosigny.com/blog/google-unternehmensprofil-2026-guide-lokale-kunden",
+      "title": "Google Unternehmensprofil 2026 Guide für lokale Kunden",
+      "snippet": "dosigny.com\nhttps://www.dosigny.com › blog\nGoogle Unternehmensprofil 2026 Guide für lokale Kunden\n\n15. Juli 2026 · Bevor ein lokaler Kunde Ihre Website jemals sieht, sieht er etwas anderes: Ihr Google Unternehmensprofil. Die Karte …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-15T11:25:32.348250+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-f832dad7c5f18e53",
       "source": "support.google.com",
@@ -540,44 +532,6 @@
         "marketplace_listing": true
       },
       "detected_at": "2026-11-08T01:26:42.863614+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-abc58def3a39240a",
-      "source": "freelancer.com",
-      "source_url": "https://www.freelancer.com/projects/content-marketing/deutschsprachiger-seo-spezialist",
-      "title": "Deutschsprachiger SEO-Spezialist für langfristige Partnerschaft gesucht",
-      "snippet": "freelancer.com\nhttps://www.freelancer.com › projects › content...\nDeutschsprachiger SEO-Spezialist für langfristige Partnerschaft gesucht\n\n26. Apr. 2026 · I have a proven track record in German SEO, including on-page SEO, technical SEO, local SEO, and white-hat link …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 6,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 3,
-        "marketplace_listing": true
-      },
-      "detected_at": "2026-09-22T04:54:15.548838+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-f198ac762f25f40f",
-      "source": "support.google.com",
-      "source_url": "https://support.google.com/business/answer/13763036?hl=de",
-      "title": "Richtlinien zur Berechtigung und Inhaberschaft für Unternehmen",
-      "snippet": "Google Support\nhttps://support.google.com › business › answer\nRichtlinien zur Berechtigung und Inhaberschaft für Unternehmen\n\nUnternehmensprofil-Dashboard Google Unternehmensprofil Unternehmensprofil bei Google bearbeiten Informationen in …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
-      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-      "raw_score": 2,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-09-21T12:46:26.959331+00:00",
       "review_status": "PENDING_QA",
       "department": "intent_opportunity_acquisition",
       "browser_fallback": true

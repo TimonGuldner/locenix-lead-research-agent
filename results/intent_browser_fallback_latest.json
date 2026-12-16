@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15A_BROWSER_FALLBACK",
-    "last_run_at": "2026-12-15T11:25:32.348250+00:00",
+    "last_run_at": "2026-12-16T05:56:11.954170+00:00",
     "status": "OK",
-    "signals_added": 2,
+    "signals_added": 0,
     "stale_signals_removed": 0,
     "pages_checked": 8,
     "blocked_pages": 0,
@@ -23,46 +23,7 @@
     "site:freelancermap.de \"Local SEO\"",
     "site:reddit.com \"Google Unternehmensprofil\" Deutschland"
   ],
-  "added": [
-    {
-      "signal_id": "intent-b6965934dc64641c",
-      "source": "searchlab.nl",
-      "source_url": "https://searchlab.nl/de/statistiken/google-unternehmensprofil-statistiken-2026",
-      "title": "Google Unternehmensprofil Statistiken 2026: Zahlen & Studien",
-      "snippet": "searchlab.nl\nhttps://searchlab.nl › de › statistiken\nGoogle Unternehmensprofil Statistiken 2026: Zahlen & Studien\n\n4. Dez. 2026 · Das Google Unternehmensprofil (früher Google My Business) ist für lokale Unternehmen der wichtigste kostenlose …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
-      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-      "raw_score": 2,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-12-15T11:25:32.348250+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-9b5c1e8fedf1df08",
-      "source": "dosigny.com",
-      "source_url": "https://www.dosigny.com/blog/google-unternehmensprofil-2026-guide-lokale-kunden",
-      "title": "Google Unternehmensprofil 2026 Guide für lokale Kunden",
-      "snippet": "dosigny.com\nhttps://www.dosigny.com › blog\nGoogle Unternehmensprofil 2026 Guide für lokale Kunden\n\n15. Juli 2026 · Bevor ein lokaler Kunde Ihre Website jemals sieht, sieht er etwas anderes: Ihr Google Unternehmensprofil. Die Karte …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
-      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-      "raw_score": 2,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-12-15T11:25:32.348250+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    }
-  ],
+  "added": [],
   "blockers": [],
   "errors": []
 }

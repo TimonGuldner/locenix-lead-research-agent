@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 122,
-  "focus": "city_exploitation",
+  "learning_run_count": 123,
+  "focus": "industry_exploitation",
   "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Muenchen"
+    "Oberhausen",
+    "Rostock",
+    "Siegburg"
   ],
   "selected_industries": [
-    "Barbershop",
-    "Dachdecker",
-    "Elektriker"
+    "Tierarzt"
   ],
   "selected_pairs": [
     {
-      "city": "Muenchen",
-      "industry": "Barbershop",
-      "query": "Barbershop Muenchen"
+      "city": "Oberhausen",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Oberhausen"
     },
     {
-      "city": "Muenchen",
-      "industry": "Dachdecker",
-      "query": "Dachdecker Muenchen"
+      "city": "Rostock",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Rostock"
     },
     {
-      "city": "Muenchen",
-      "industry": "Elektriker",
-      "query": "Elektriker Muenchen"
+      "city": "Siegburg",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Siegburg"
     }
   ],
   "queries_per_run": 3

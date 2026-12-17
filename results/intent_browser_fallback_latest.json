@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15A_BROWSER_FALLBACK",
-    "last_run_at": "2026-12-17T19:00:03.348856+00:00",
+    "last_run_at": "2026-12-17T23:37:45.761191+00:00",
     "status": "PARTIAL",
-    "signals_added": 0,
+    "signals_added": 2,
     "stale_signals_removed": 0,
     "pages_checked": 6,
     "blocked_pages": 0,
@@ -23,16 +23,55 @@
     "site:freelancermap.de \"Local SEO\"",
     "site:reddit.com \"Google Unternehmensprofil\" Deutschland"
   ],
-  "added": [],
+  "added": [
+    {
+      "signal_id": "intent-c99dc24e80bf93e8",
+      "source": "support.google.com",
+      "source_url": "https://support.google.com/business/answer/3039617?hl=de",
+      "title": "Unternehmensprofil bearbeiten - Google Unternehmensprofil-Hilfe",
+      "snippet": "Google Support\nhttps://support.google.com › business › answer\nUnternehmensprofil bearbeiten - Google Unternehmensprofil-Hilfe\n\nSie können Ihr Unternehmensprofil direkt in der Google Suche oder auf Google Maps bearbeiten. Je nachdem, welches …Mehr lesen",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 2,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-17T23:37:45.761191+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-38efea12ea428d9b",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/hire/seo-managers/de/",
+      "title": "Best SEO Managers in Germany (Oct 2026) - Upwork",
+      "snippet": "Upwork\nhttps://www.upwork.com › hire › seo-managers › de\nDieses Ergebnis übersetzen\nBest SEO Managers in Germany (Oct 2026) - Upwork\n\nMy experience covers German SEO and DACH SEO markets, local SEO in Germany, Switzerland and Austria, international SEO …Mehr lesen",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 4,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-17T23:37:45.761191+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    }
+  ],
   "blockers": [],
   "errors": [
     {
-      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=%22Local%20SEO%22%20Projekt%20Deutschland%20Freelancer\nCall log:\n  - navigating to \"https://www.bing.com/search?q=%22Local%20SEO%22%20Projekt%20Deutschland%20Freelancer\", waiting until \"domcontentloaded\"\n"
+      "query": "site:upwork.com/freelance-jobs \"Local SEO\" Germany",
+      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=site%3Aupwork.com/freelance-jobs%20%22Local%20SEO%22%20Germany\nCall log:\n  - navigating to \"https://www.bing.com/search?q=site%3Aupwork.com/freelance-jobs%20%22Local%20SEO%22%20Germany\", waiting until \"domcontentloaded\"\n"
     },
     {
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=%22Google%20Business%20Profile%22%20German%20Local%20SEO%20freelancer%20job\nCall log:\n  - navigating to \"https://www.bing.com/search?q=%22Google%20Business%20Profile%22%20German%20Local%20SEO%20freelancer%20job\", waiting until \"domcontentl"
+      "query": "site:reddit.com \"Google Unternehmensprofil\" Deutschland",
+      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=site%3Areddit.com%20%22Google%20Unternehmensprofil%22%20Deutschland\nCall log:\n  - navigating to \"https://www.bing.com/search?q=site%3Areddit.com%20%22Google%20Unternehmensprofil%22%20Deutschland\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }

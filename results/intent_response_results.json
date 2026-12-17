@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:00:55.890366+00:00",
+  "generated_at": "2026-12-17T23:38:23.294946+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -480,6 +480,26 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf dosigny.com gestolpert. Du beschreibst dort sinngemäß: dosigny.com\nhttps://www.dosigny.com › blog\nGoogle Unternehmensprofil 2026 Guide für lokale Kunden\n\n15. Juli 2026 · Bevor ein lokaler Kunde Ihre Website jemals sieht, sieht er etwas anderes: Ihr Google Unternehmensprofil. Die Karte …\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-15T11:26:27.242913+00:00"
+    },
+    {
+      "signal_id": "intent-c99dc24e80bf93e8",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "support.google.com",
+      "source_url": "https://support.google.com/business/answer/3039617?hl=de",
+      "draft": "Hallo, ich bin über deinen Beitrag auf support.google.com gestolpert. Du beschreibst dort sinngemäß: Google Support\nhttps://support.google.com › business › answer\nUnternehmensprofil bearbeiten - Google Unternehmensprofil-Hilfe\n\nSie können Ihr Unternehmensprofil direkt in der Google Suche oder auf Google Maps bearbeiten. Je nachdem, welches …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-17T23:38:23.294946+00:00"
+    },
+    {
+      "signal_id": "intent-38efea12ea428d9b",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/hire/seo-managers/de/",
+      "draft": "Hallo, ich bin über deinen Beitrag auf upwork.com gestolpert. Du beschreibst dort sinngemäß: Upwork\nhttps://www.upwork.com › hire › seo-managers › de\nDieses Ergebnis übersetzen\nBest SEO Managers in Germany (Oct 2026) - Upwork\n\nMy experience covers German SEO and DACH SEO markets, local SEO in Germany, Switzerland and Austria, international SEO …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-17T23:38:23.294946+00:00"
     }
   ]
 }

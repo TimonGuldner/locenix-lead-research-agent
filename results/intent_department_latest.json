@@ -1,101 +1,53 @@
 {
   "agent": "AGENT_15_INTENT_OPPORTUNITY_HEAD",
   "parent": "AGENT_0_LOCENIX_CEO",
-  "generated_at": "2026-12-17T19:01:13.703460+00:00",
+  "generated_at": "2026-12-17T23:38:38.164515+00:00",
   "department_status": "ATTENTION",
-  "next_agent": "intent_scout",
-  "reason": "intent_scout reports unresolved errors and should be inspected before scaling.",
+  "next_agent": "browser_fallback",
+  "reason": "browser_fallback reports unresolved errors and should be inspected before scaling.",
   "metrics": {
-    "signals_found": 52,
-    "hot": 44,
+    "signals_found": 54,
+    "hot": 46,
     "warm": 4,
     "watch": 0,
     "rejected": 4,
-    "responses_prepared": 48,
+    "responses_prepared": 50,
     "responses_sent": 0,
     "positive_replies": 0,
     "trials": 0,
     "paid_customers": 0,
-    "browser_fallback_added": 0,
+    "browser_fallback_added": 2,
     "browser_stale_removed": 0,
     "transport_errors_recovered": 0,
-    "learning_runs": 325,
+    "learning_runs": 326,
     "learning_queries": 5,
     "learning_sources": 28,
     "learning_boosted_queries": 5,
     "learning_paused_queries": 0,
     "learning_provider_cooldowns": 2,
     "human_action_required": 0,
-    "errors": 58
+    "errors": 49
   },
   "children": {
     "intent_scout": {
       "agent": "AGENT_15A_INTENT_SCOUT",
-      "last_run_at": "2026-12-17T19:00:00.544970+00:00",
+      "last_run_at": "2026-12-17T23:37:45.010381+00:00",
       "signals_found": 48,
       "new_signals": 0,
       "unreviewed": 48,
-      "queries_run": 11,
-      "errors": 11,
-      "query_errors": [
-        {
-          "provider": "reddit_api",
-          "query": "Google Unternehmensprofil",
-          "error": "HTTP Error 403: Blocked"
-        },
-        {
-          "provider": "reddit_api",
-          "query": "Google Maps Local SEO",
-          "error": "HTTP Error 403: Blocked"
-        },
-        {
-          "provider": "reddit_api",
-          "query": "Google Business Profile",
-          "error": "HTTP Error 403: Blocked"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Google Maps\" Ranking Hilfe Unternehmen Deutschland",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Google Business Profile\" German Local SEO freelancer job",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "site:upwork.com/freelance-jobs \"Google Business Profile\" German",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "site:upwork.com/freelance-jobs \"Local SEO\" Germany",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "site:freelancermap.de \"Local SEO\"",
-          "error": "HTTP Error 401: Unauthorized"
-        }
-      ],
+      "queries_run": 8,
+      "errors": 0,
+      "query_errors": [],
       "provider_hits": {
         "verified_seed": 3,
         "reddit_api": 0,
         "jina_search": 0,
         "duckduckgo": 0
       },
-      "providers_skipped_by_learning": [],
+      "providers_skipped_by_learning": [
+        "jina_search",
+        "reddit_api"
+      ],
       "learning_config_used": true,
       "sources": [
         "3webseiten.de",
@@ -130,9 +82,9 @@
     },
     "browser_fallback": {
       "agent": "AGENT_15A_BROWSER_FALLBACK",
-      "last_run_at": "2026-12-17T19:00:03.348856+00:00",
+      "last_run_at": "2026-12-17T23:37:45.761191+00:00",
       "status": "PARTIAL",
-      "signals_added": 0,
+      "signals_added": 2,
       "stale_signals_removed": 0,
       "pages_checked": 6,
       "blocked_pages": 0,
@@ -144,23 +96,23 @@
     },
     "intent_qa": {
       "agent": "AGENT_15B_INTENT_QA",
-      "last_run_at": "2026-12-17T19:00:05.810133+00:00",
+      "last_run_at": "2026-12-17T23:37:56.146523+00:00",
       "pending": 0,
-      "hot": 44,
+      "hot": 46,
       "warm": 4,
       "watch": 0,
       "rejected": 4,
       "airtable_created": 0,
       "airtable_updated": 4,
       "quarantined": 4,
-      "errors": 45
+      "errors": 47
     },
     "platform_access": {},
     "intent_response": {
       "agent": "AGENT_15D_INTENT_RESPONSE",
-      "last_run_at": "2026-12-17T19:00:55.890366+00:00",
-      "prepared": 48,
-      "new_prepared": 0,
+      "last_run_at": "2026-12-17T23:38:23.294946+00:00",
+      "prepared": 50,
+      "new_prepared": 2,
       "pending": 0,
       "sent": 0,
       "errors": 0,
@@ -169,10 +121,10 @@
     "intent_conversation": {},
     "intent_learning": {
       "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-      "last_run_at": "2026-12-17T19:00:55.943276+00:00",
+      "last_run_at": "2026-12-17T23:38:23.349807+00:00",
       "status": "OK",
-      "learning_run_count": 325,
-      "evaluated_opportunities": 48,
+      "learning_run_count": 326,
+      "evaluated_opportunities": 50,
       "queries_learned": 5,
       "sources_learned": 28,
       "boosted_queries": 5,

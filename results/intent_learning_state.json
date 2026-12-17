@@ -1,9 +1,9 @@
 {
   "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-  "last_run_at": "2026-12-17T19:00:55.943276+00:00",
+  "last_run_at": "2026-12-17T23:38:23.349807+00:00",
   "status": "OK",
-  "learning_run_count": 325,
-  "evaluated_opportunities": 48,
+  "learning_run_count": 326,
+  "evaluated_opportunities": 50,
   "queries_learned": 5,
   "sources_learned": 28,
   "boosted_queries": 5,

@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-17T23:38:38.164515+00:00",
+  "last_run_at": "2026-12-18T05:19:15.815791+00:00",
   "department_status": "ATTENTION",
   "next_agent": "browser_fallback",
   "reason": "browser_fallback reports unresolved errors and should be inspected before scaling.",
@@ -13,15 +13,15 @@
   "positive_replies": 0,
   "trials": 0,
   "paid_customers": 0,
-  "browser_fallback_added": 2,
+  "browser_fallback_added": 0,
   "browser_stale_removed": 0,
   "transport_errors_recovered": 0,
-  "learning_runs": 326,
+  "learning_runs": 327,
   "learning_queries": 5,
   "learning_sources": 28,
   "learning_boosted_queries": 5,
   "learning_paused_queries": 0,
   "learning_provider_cooldowns": 2,
   "human_action_required": 0,
-  "errors": 49
+  "errors": 48
 }

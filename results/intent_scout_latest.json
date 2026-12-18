@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-17T23:37:45.010381+00:00",
-    "signals_found": 48,
+    "last_run_at": "2026-12-18T05:18:29.222981+00:00",
+    "signals_found": 50,
     "new_signals": 0,
-    "unreviewed": 48,
+    "unreviewed": 50,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -61,6 +61,44 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-c99dc24e80bf93e8",
+      "source": "support.google.com",
+      "source_url": "https://support.google.com/business/answer/3039617?hl=de",
+      "title": "Unternehmensprofil bearbeiten - Google Unternehmensprofil-Hilfe",
+      "snippet": "Google Support\nhttps://support.google.com › business › answer\nUnternehmensprofil bearbeiten - Google Unternehmensprofil-Hilfe\n\nSie können Ihr Unternehmensprofil direkt in der Google Suche oder auf Google Maps bearbeiten. Je nachdem, welches …Mehr lesen",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 2,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-17T23:37:45.761191+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-38efea12ea428d9b",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/hire/seo-managers/de/",
+      "title": "Best SEO Managers in Germany (Oct 2026) - Upwork",
+      "snippet": "Upwork\nhttps://www.upwork.com › hire › seo-managers › de\nDieses Ergebnis übersetzen\nBest SEO Managers in Germany (Oct 2026) - Upwork\n\nMy experience covers German SEO and DACH SEO markets, local SEO in Germany, Switzerland and Austria, international SEO …Mehr lesen",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 4,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-17T23:37:45.761191+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-b6965934dc64641c",
       "source": "searchlab.nl",
@@ -485,44 +523,6 @@
       "source_url": "https://www.freelancer.com/projects/keyword-research/local-seo-google-business-profile-40759603",
       "title": "Local SEO and Google Business Profile Expert - Freelancer",
       "snippet": "Freelancer\nhttps://www.freelancer.com › projects › keyword...\nDieses Ergebnis übersetzen\nLocal SEO and Google Business Profile Expert - Freelancer\n\nProject Description We are looking for an experienced Local SEO Specialist to manage and optimise our Google Business Profile …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 7,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 3,
-        "active_intent_hits": 2,
-        "marketplace_listing": true
-      },
-      "detected_at": "2026-11-08T01:26:42.863614+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-101027f6807682b5",
-      "source": "serpworks.com",
-      "source_url": "https://serpworks.com/",
-      "title": "Hire Local SEO Freelancers | Local SEO Marketplace | Serpworks",
-      "snippet": "serpworks.com\nhttps://serpworks.com\nDieses Ergebnis übersetzen\nHire Local SEO Freelancers | Local SEO Marketplace | Serpworks\n\nFind and hire vetted freelancers for Google Business Profile, local rankings, citations, content, link building and more. Skilled experts. …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 5,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 3,
-        "active_intent_hits": 2,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-11-08T01:26:42.863614+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-9d819847dfcebdda",
-      "source": "upwork.com",
-      "source_url": "https://www.upwork.com/freelance-jobs/apply/Google-Business-GMB-Local-SEO-Specialist-Needed_~022110478451386675915/",
-      "title": "Google My Business (GMB) & Local SEO Specialist Needed",
-      "snippet": "Upwork\nhttps://www.upwork.com › freelance-jobs › apply › Googl…\nDieses Ergebnis übersetzen\nGoogle My Business (GMB) & Local SEO Specialist Needed\n\nWe are looking for an experienced SEO specialist to improve our local search visibility, Google Maps rankings, and website …",
       "query": "\"Google Business Profile\" German Local SEO freelancer job",
       "raw_score": 7,
       "provider": "cloud_browser_bing",

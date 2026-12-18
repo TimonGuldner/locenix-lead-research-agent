@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-18T05:19:05.561528+00:00",
+    "last_run_at": "2026-12-18T12:42:24.722531+00:00",
     "status": "OK",
-    "learning_run_count": 327,
-    "evaluated_opportunities": 50,
+    "learning_run_count": 328,
+    "evaluated_opportunities": 51,
     "queries_learned": 5,
     "sources_learned": 28,
     "boosted_queries": 5,
@@ -15,8 +15,8 @@
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-18T05:19:05.561528+00:00",
-    "learning_run_count": 327,
+    "generated_at": "2026-12-18T12:42:24.722531+00:00",
+    "learning_run_count": 328,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -66,13 +66,6 @@
     "paused_queries": [],
     "blocked_domains": [],
     "provider_policy": {
-      "jina_search": {
-        "fail_streak": 57,
-        "cooldown": true,
-        "probe_due": false,
-        "last_errors": 0,
-        "last_hits": 0
-      },
       "duckduckgo": {
         "fail_streak": 2,
         "cooldown": false,
@@ -81,6 +74,13 @@
         "last_hits": 0
       },
       "reddit_api": {
+        "fail_streak": 57,
+        "cooldown": true,
+        "probe_due": false,
+        "last_errors": 0,
+        "last_hits": 0
+      },
+      "jina_search": {
         "fail_streak": 57,
         "cooldown": true,
         "probe_due": false,
@@ -138,9 +138,9 @@
           "qualified_rate": 1.0
         },
         "\"Local SEO\" Projekt Deutschland Freelancer": {
-          "samples": 8,
-          "reward": 32.0,
-          "hot": 8,
+          "samples": 9,
+          "reward": 36.0,
+          "hot": 9,
           "warm": 0,
           "watch": 0,
           "reject": 0,
@@ -231,9 +231,9 @@
           "qualified_rate": 1.0
         },
         "aloma.de": {
-          "samples": 1,
-          "reward": 4.0,
-          "hot": 1,
+          "samples": 2,
+          "reward": 8.0,
+          "hot": 2,
           "warm": 0,
           "watch": 0,
           "reject": 0,
@@ -545,15 +545,15 @@
           "qualified_rate": 1.0
         },
         "cloud_browser_bing": {
-          "samples": 47,
-          "reward": 186.0,
-          "hot": 46,
+          "samples": 48,
+          "reward": 190.0,
+          "hot": 47,
           "warm": 1,
           "watch": 0,
           "reject": 0,
           "positive": 0,
           "negative": 0,
-          "avg_reward": 3.957,
+          "avg_reward": 3.958,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
         }

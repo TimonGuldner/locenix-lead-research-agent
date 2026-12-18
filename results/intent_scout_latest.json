@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-18T12:42:08.191103+00:00",
-    "signals_found": 50,
+    "last_run_at": "2026-12-18T18:53:07.402988+00:00",
+    "signals_found": 51,
     "new_signals": 0,
-    "unreviewed": 50,
+    "unreviewed": 51,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -61,6 +61,25 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-754c3f8d04056c76",
+      "source": "aloma.de",
+      "source_url": "https://www.aloma.de/en/marketing-directory/local-seo-en/",
+      "title": "Local SEO Deutschland: Local SEO Freelancer & Agenturen | Aloma.de",
+      "snippet": "aloma.de\nhttps://www.aloma.de › en › marketing-directory › local-seo-en\nLocal SEO Deutschland: Local SEO Freelancer & Agenturen | Aloma.de\n\nWhether you choose a freelancer or a local SEO agency depends on how extensive your local SEO project is. In the list below, …",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-18T12:42:10.144503+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-c99dc24e80bf93e8",
       "source": "support.google.com",
@@ -511,25 +530,6 @@
         "relevance_hits": 1,
         "active_intent_hits": 1,
         "marketplace_listing": false
-      },
-      "detected_at": "2026-11-08T01:26:42.863614+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-f523edb55867f5da",
-      "source": "freelancer.com",
-      "source_url": "https://www.freelancer.com/projects/keyword-research/local-seo-google-business-profile-40759603",
-      "title": "Local SEO and Google Business Profile Expert - Freelancer",
-      "snippet": "Freelancer\nhttps://www.freelancer.com › projects › keyword...\nDieses Ergebnis übersetzen\nLocal SEO and Google Business Profile Expert - Freelancer\n\nProject Description We are looking for an experienced Local SEO Specialist to manage and optimise our Google Business Profile …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 7,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 3,
-        "active_intent_hits": 2,
-        "marketplace_listing": true
       },
       "detected_at": "2026-11-08T01:26:42.863614+00:00",
       "review_status": "PENDING_QA",

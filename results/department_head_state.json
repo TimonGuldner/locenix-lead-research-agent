@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-18T15:32:46.244515+00:00",
+  "last_run_at": "2026-12-18T17:53:24.257059+00:00",
   "department_status": "BLOCKED",
   "next_agent": null,
   "reason": "Airtable sync has errors; downstream work is paused.",

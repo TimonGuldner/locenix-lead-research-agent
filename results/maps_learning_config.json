@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-  "generated_at": "2026-12-17T13:22:00.001065+00:00",
-  "learning_run_count": 123,
+  "generated_at": "2026-12-18T12:57:33.492299+00:00",
+  "learning_run_count": 124,
   "mode": "SAFE_OUTCOME_LEARNING",
   "principle": "Optimize Google Maps research toward downstream sales quality, not raw lead count; never rewrite code or relax safety/legal guardrails.",
   "exploration_share": 0.15,
@@ -9,12 +9,12 @@
   "minimum_samples_before_boost": 2,
   "industry_weights": {
     "Zahnarzt": 1.282,
-    "Autowerkstatt": 1.162,
+    "Autowerkstatt": 1.163,
     "Tierarzt": 1.283,
     "Immobilienmakler": 1.142,
     "Sanitaer Heizung": 1.12,
     "Elektriker": 1.0,
-    "Physiotherapie": 1.204,
+    "Physiotherapie": 1.207,
     "Nagelstudio": 1.13,
     "Fahrschule": 1.102,
     "Kosmetikstudio": 1.174,
@@ -32,7 +32,7 @@
   },
   "city_weights": {
     "Muenchen": 1.294,
-    "Berlin": 1.172,
+    "Berlin": 1.173,
     "Hamburg": 1.278,
     "Bonn": 1.0,
     "Potsdam": 1.04,

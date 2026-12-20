@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-19T12:26:50.195215+00:00",
+    "last_run_at": "2026-12-20T12:32:50.243849+00:00",
     "status": "OK",
-    "learning_run_count": 125,
+    "learning_run_count": 126,
     "research_leads_evaluated": 203,
     "leads_with_downstream_evidence": 183,
     "airtable_leads_deduped": 62,
@@ -18,8 +18,8 @@
   },
   "learning": {
     "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-19T12:26:50.195215+00:00",
-    "learning_run_count": 125,
+    "generated_at": "2026-12-20T12:32:50.243849+00:00",
+    "learning_run_count": 126,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Optimize Google Maps research toward downstream sales quality, not raw lead count; never rewrite code or relax safety/legal guardrails.",
     "exploration_share": 0.15,
@@ -32,7 +32,7 @@
       "Immobilienmakler": 1.142,
       "Sanitaer Heizung": 1.12,
       "Elektriker": 1.0,
-      "Physiotherapie": 1.209,
+      "Physiotherapie": 1.21,
       "Nagelstudio": 1.13,
       "Fahrschule": 1.102,
       "Kosmetikstudio": 1.174,
@@ -50,7 +50,7 @@
     },
     "city_weights": {
       "Muenchen": 1.294,
-      "Berlin": 1.174,
+      "Berlin": 1.175,
       "Hamburg": 1.278,
       "Bonn": 1.0,
       "Potsdam": 1.04,

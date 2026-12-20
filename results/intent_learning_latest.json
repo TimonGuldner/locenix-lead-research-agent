@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-20T00:55:54.337450+00:00",
+    "last_run_at": "2026-12-20T08:07:23.475816+00:00",
     "status": "OK",
-    "learning_run_count": 334,
+    "learning_run_count": 335,
     "evaluated_opportunities": 51,
     "queries_learned": 5,
     "sources_learned": 28,
@@ -15,8 +15,8 @@
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-20T00:55:54.337450+00:00",
-    "learning_run_count": 334,
+    "generated_at": "2026-12-20T08:07:23.475816+00:00",
+    "learning_run_count": 335,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -73,9 +73,9 @@
         "last_errors": 0,
         "last_hits": 3
       },
-      "duckduckgo": {
-        "fail_streak": 2,
-        "cooldown": false,
+      "reddit_api": {
+        "fail_streak": 58,
+        "cooldown": true,
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 0
@@ -87,9 +87,9 @@
         "last_errors": 0,
         "last_hits": 0
       },
-      "reddit_api": {
-        "fail_streak": 58,
-        "cooldown": true,
+      "duckduckgo": {
+        "fail_streak": 2,
+        "cooldown": false,
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 0

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:03:32.766613+00:00",
+  "generated_at": "2026-12-20T23:32:49.912907+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -520,6 +520,16 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf minimalistisch-design.de gestolpert. Du beschreibst dort sinngemäß: minimalistisch-design.de\nhttps://minimalistisch-design.de › ratgeber › google...\nGoogle Unternehmensprofil einrichten: Schritt-für-Schritt-Anleitung\n\nWie richte ich ein Google Unternehmensprofil ein? Anleitung mit Verifizierung, Kategorien, Fotos, Bewertungen und Lösungen für …\n\nFehlen: Freelancer · DeutschlandMuss enthalten: Freelancer · Deutschland\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-20T20:03:32.766613+00:00"
+    },
+    {
+      "signal_id": "intent-6c61389ac652ae62",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "seothinking.de",
+      "source_url": "https://seothinking.de/",
+      "draft": "Hallo, ich bin über deinen Beitrag auf seothinking.de gestolpert. Du beschreibst dort sinngemäß: seothinking.de\nhttps://seothinking.de\nWebdesign, SEO & GEO Freelancer Frankfurt | SEOthinking\n\nIch optimiere dein Google Unternehmensprofil, lokale Landingpages, Strukturdaten und regionale Signale – damit du im Local Pack, …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-20T23:32:49.912907+00:00"
     }
   ]
 }

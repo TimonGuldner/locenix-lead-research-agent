@@ -1,12 +1,12 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-20T20:03:32.856835+00:00",
+    "last_run_at": "2026-12-20T23:32:49.974373+00:00",
     "status": "OK",
-    "learning_run_count": 337,
-    "evaluated_opportunities": 52,
+    "learning_run_count": 338,
+    "evaluated_opportunities": 53,
     "queries_learned": 5,
-    "sources_learned": 29,
+    "sources_learned": 30,
     "boosted_queries": 5,
     "paused_queries": 0,
     "blocked_domains": 0,
@@ -15,8 +15,8 @@
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-20T20:03:32.856835+00:00",
-    "learning_run_count": 337,
+    "generated_at": "2026-12-20T23:32:49.974373+00:00",
+    "learning_run_count": 338,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -55,7 +55,8 @@
       "seoagentur.de": 1.8,
       "searchlab.nl": 1.8,
       "dosigny.com": 1.8,
-      "minimalistisch-design.de": 1.8
+      "minimalistisch-design.de": 1.8,
+      "seothinking.de": 1.8
     },
     "boosted_queries": [
       "\"Google Unternehmensprofil\" Freelancer Deutschland",
@@ -67,6 +68,13 @@
     "paused_queries": [],
     "blocked_domains": [],
     "provider_policy": {
+      "jina_search": {
+        "fail_streak": 59,
+        "cooldown": true,
+        "probe_due": false,
+        "last_errors": 0,
+        "last_hits": 0
+      },
       "verified_seed": {
         "fail_streak": 0,
         "cooldown": false,
@@ -74,23 +82,16 @@
         "last_errors": 0,
         "last_hits": 3
       },
-      "jina_search": {
-        "fail_streak": 59,
-        "cooldown": true,
+      "duckduckgo": {
+        "fail_streak": 2,
+        "cooldown": false,
         "probe_due": false,
-        "last_errors": 7,
+        "last_errors": 0,
         "last_hits": 0
       },
       "reddit_api": {
         "fail_streak": 59,
         "cooldown": true,
-        "probe_due": false,
-        "last_errors": 3,
-        "last_hits": 0
-      },
-      "duckduckgo": {
-        "fail_streak": 2,
-        "cooldown": false,
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 0
@@ -126,9 +127,9 @@
           "qualified_rate": 1.0
         },
         "\"Google Unternehmensprofil\" Freelancer Deutschland": {
-          "samples": 13,
-          "reward": 52.0,
-          "hot": 13,
+          "samples": 14,
+          "reward": 56.0,
+          "hot": 14,
           "warm": 0,
           "watch": 0,
           "reject": 0,
@@ -542,6 +543,19 @@
           "avg_reward": 4.0,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
+        },
+        "seothinking.de": {
+          "samples": 1,
+          "reward": 4.0,
+          "hot": 1,
+          "warm": 0,
+          "watch": 0,
+          "reject": 0,
+          "positive": 0,
+          "negative": 0,
+          "avg_reward": 4.0,
+          "reject_rate": 0.0,
+          "qualified_rate": 1.0
         }
       },
       "providers": {
@@ -559,15 +573,15 @@
           "qualified_rate": 1.0
         },
         "cloud_browser_bing": {
-          "samples": 49,
-          "reward": 194.0,
-          "hot": 48,
+          "samples": 50,
+          "reward": 198.0,
+          "hot": 49,
           "warm": 1,
           "watch": 0,
           "reject": 0,
           "positive": 0,
           "negative": 0,
-          "avg_reward": 3.959,
+          "avg_reward": 3.96,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
         }

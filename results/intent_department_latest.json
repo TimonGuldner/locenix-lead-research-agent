@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_15_INTENT_OPPORTUNITY_HEAD",
   "parent": "AGENT_0_LOCENIX_CEO",
-  "generated_at": "2026-12-20T08:07:29.350877+00:00",
+  "generated_at": "2026-12-20T14:33:04.592215+00:00",
   "department_status": "ATTENTION",
   "next_agent": "browser_fallback",
   "reason": "browser_fallback reports unresolved errors and should be inspected before scaling.",
@@ -19,19 +19,19 @@
     "browser_fallback_added": 0,
     "browser_stale_removed": 0,
     "transport_errors_recovered": 0,
-    "learning_runs": 335,
+    "learning_runs": 336,
     "learning_queries": 5,
     "learning_sources": 28,
     "learning_boosted_queries": 5,
     "learning_paused_queries": 0,
-    "learning_provider_cooldowns": 2,
+    "learning_provider_cooldowns": 0,
     "human_action_required": 0,
-    "errors": 49
+    "errors": 51
   },
   "children": {
     "intent_scout": {
       "agent": "AGENT_15A_INTENT_SCOUT",
-      "last_run_at": "2026-12-20T08:06:59.098659+00:00",
+      "last_run_at": "2026-12-20T14:31:41.853332+00:00",
       "signals_found": 51,
       "new_signals": 0,
       "unreviewed": 51,
@@ -82,21 +82,21 @@
     },
     "browser_fallback": {
       "agent": "AGENT_15A_BROWSER_FALLBACK",
-      "last_run_at": "2026-12-20T08:07:00.013060+00:00",
+      "last_run_at": "2026-12-20T14:31:43.079318+00:00",
       "status": "PARTIAL",
       "signals_added": 0,
       "stale_signals_removed": 0,
-      "pages_checked": 7,
+      "pages_checked": 5,
       "blocked_pages": 0,
       "human_action_required": 0,
-      "errors": 1,
+      "errors": 3,
       "learning_config_used": true,
       "queries_planned": 8,
       "blocked_domains_learned": 0
     },
     "intent_qa": {
       "agent": "AGENT_15B_INTENT_QA",
-      "last_run_at": "2026-12-20T08:07:03.062884+00:00",
+      "last_run_at": "2026-12-20T14:31:45.925853+00:00",
       "pending": 0,
       "hot": 47,
       "warm": 4,
@@ -110,7 +110,7 @@
     "platform_access": {},
     "intent_response": {
       "agent": "AGENT_15D_INTENT_RESPONSE",
-      "last_run_at": "2026-12-20T08:07:23.410927+00:00",
+      "last_run_at": "2026-12-20T14:32:38.388986+00:00",
       "prepared": 51,
       "new_prepared": 0,
       "pending": 0,
@@ -121,16 +121,16 @@
     "intent_conversation": {},
     "intent_learning": {
       "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-      "last_run_at": "2026-12-20T08:07:23.475816+00:00",
+      "last_run_at": "2026-12-20T14:32:38.446196+00:00",
       "status": "OK",
-      "learning_run_count": 335,
+      "learning_run_count": 336,
       "evaluated_opportunities": 51,
       "queries_learned": 5,
       "sources_learned": 28,
       "boosted_queries": 5,
       "paused_queries": 0,
       "blocked_domains": 0,
-      "provider_cooldowns": 2,
+      "provider_cooldowns": 0,
       "errors": 0
     }
   },

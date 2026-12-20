@@ -1,25 +1,15 @@
 {
   "state": {
     "agent": "AGENT_15D_INTENT_RESPONSE",
-    "last_run_at": "2026-12-20T14:32:38.388986+00:00",
-    "prepared": 51,
-    "new_prepared": 0,
+    "last_run_at": "2026-12-20T20:03:32.766613+00:00",
+    "prepared": 52,
+    "new_prepared": 1,
     "pending": 0,
     "sent": 0,
     "errors": 0,
     "mode": "DRAFT_ONLY"
   },
   "latest_drafts": [
-    {
-      "signal_id": "intent-821b58156e451307",
-      "airtable_record_id": null,
-      "tier": "HOT",
-      "source": "freelancer.com",
-      "source_url": "https://www.freelancer.com/projects/content-writing/google-business-profile-seo-boost",
-      "draft": "Hallo, ich bin über deinen Beitrag auf freelancer.com gestolpert. Du beschreibst dort sinngemäß: freelancer.com\nhttps://www.freelancer.com › projects › content...\nGoogle Business Profile SEO Boost - Freelancer\n\nWe are looking for a reliable freelancer / long-term collaborator to help us manage and optimize our clients' Google Business Profiles …\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
-      "status": "DRAFTED",
-      "prepared_at": "2026-11-23T20:15:26.003361+00:00"
-    },
     {
       "signal_id": "intent-b9faa1396e403481",
       "airtable_record_id": null,
@@ -209,6 +199,16 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf aloma.de gestolpert. Du beschreibst dort sinngemäß: aloma.de\nhttps://www.aloma.de › en › marketing-directory › local-seo-en\nLocal SEO Deutschland: Local SEO Freelancer & Agenturen | Aloma.de\n\nWhether you choose a freelancer or a local SEO agency depends on how extensive your local SEO project is. In the list below, …\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-18T12:42:24.664139+00:00"
+    },
+    {
+      "signal_id": "intent-a0411d6d2b6c7412",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "minimalistisch-design.de",
+      "source_url": "https://minimalistisch-design.de/ratgeber/google-unternehmensprofil-einrichten",
+      "draft": "Hallo, ich bin über deinen Beitrag auf minimalistisch-design.de gestolpert. Du beschreibst dort sinngemäß: minimalistisch-design.de\nhttps://minimalistisch-design.de › ratgeber › google...\nGoogle Unternehmensprofil einrichten: Schritt-für-Schritt-Anleitung\n\nWie richte ich ein Google Unternehmensprofil ein? Anleitung mit Verifizierung, Kategorien, Fotos, Bewertungen und Lösungen für …\n\nFehlen: Freelancer · DeutschlandMuss enthalten: Freelancer · Deutschland\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-20T20:03:32.766613+00:00"
     }
   ]
 }

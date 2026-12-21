@@ -208,6 +208,47 @@ def _dispatch_from_environment() -> None:
     _print_post(post, mode)
 
 
+def _dispatch_from_issue() -> None:
+    """Schedule a Pinterest Pin submitted as a structured GitHub issue."""
+    event_path = os.getenv("GITHUB_EVENT_PATH", "").strip()
+    if not event_path:
+        raise RuntimeError("GITHUB_EVENT_PATH is missing; this command is for GitHub Actions.")
+    with open(event_path, encoding="utf-8") as event_file:
+        event = json.load(event_file)
+
+    issue = event.get("issue") or {}
+    repository = event.get("repository") or {}
+    owner = (repository.get("owner") or {}).get("login", "")
+    author = (issue.get("user") or {}).get("login", "")
+    if not owner or author.casefold() != owner.casefold():
+        raise ValueError("Only issues created by the repository owner can schedule Pins.")
+    if not (issue.get("title") or "").startswith("[PIN-SCHEDULE] "):
+        raise ValueError("Issue title must start with '[PIN-SCHEDULE] '.")
+
+    try:
+        details = json.loads(issue.get("body") or "")
+    except json.JSONDecodeError as exc:
+        raise ValueError("Issue body must contain the Pin details as a JSON object.") from exc
+    if not isinstance(details, dict):
+        raise ValueError("Issue body must contain a JSON object.")
+    mode = details.get("mode", "schedule")
+    if details.get("platform", "pinterest") != "pinterest":
+        raise ValueError("This GitHub issue route only accepts Pinterest Pins.")
+
+    post = create_post(
+        mode=mode,
+        platform="pinterest",
+        account_id=str(details.get("account_id", "")),
+        content=str(details.get("content", "")),
+        scheduled_for=details.get("scheduled_for"),
+        media_urls=[str(details.get("image_url", ""))],
+        title=details.get("title"),
+        board_id=details.get("board_id"),
+        link=details.get("link"),
+    )
+    _print_post(post, mode)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -225,6 +266,10 @@ def main(argv: list[str] | None = None) -> int:
         "dispatch-env",
         help="Create a draft or future post from ZERNIO_* environment variables.",
     )
+    commands.add_parser(
+        "dispatch-issue",
+        help="Schedule a Pinterest Pin from a repository-owner GitHub issue.",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -234,6 +279,8 @@ def main(argv: list[str] | None = None) -> int:
             _print_destinations(args.account_id)
         elif args.command == "dispatch-env":
             _dispatch_from_environment()
+        elif args.command == "dispatch-issue":
+            _dispatch_from_issue()
         else:
             mode = args.command
             post = create_post(

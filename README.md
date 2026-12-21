@@ -38,7 +38,26 @@ The optional Zernio integration can list accounts already connected in your Zern
 
    For Pinterest, add `--media-url https://example.com/pin.jpg --title "Pin title" --board-id BOARD_ID`; `--link https://example.com/page` is optional.
 6. To schedule, use the `schedule` command with `--scheduled-for` set to a future ISO 8601 date/time including its timezone, for example `2027-01-15T09:00:00+01:00`.
-7. Alternatively, run **Zernio social publishing** manually from the GitHub Actions tab. Choose `draft` or `schedule`; scheduled posts require a future time. No automatic workflow trigger is enabled.
+7. Alternatively, run **Zernio social publishing** manually from the GitHub Actions tab. Choose `draft` or `schedule`; scheduled posts require a future time. There is no recurring timer; posts run only when requested.
+
+### Pinterest Pins directly from ChatGPT
+The same workflow can also accept a structured GitHub issue. Create an issue titled `[PIN-SCHEDULE] Pin title` with a JSON body like this; the repository owner's issue automatically triggers the Zernio scheduling workflow:
+
+```json
+{
+  "mode": "schedule",
+  "platform": "pinterest",
+  "account_id": "YOUR_PINTEREST_ACCOUNT_ID",
+  "board_id": "YOUR_BOARD_ID",
+  "title": "Pin title",
+  "content": "Pin description",
+  "image_url": "https://example.com/pin.jpg",
+  "link": "https://example.com/page",
+  "scheduled_for": "2027-01-15T09:00:00+01:00"
+}
+```
+
+The issue route accepts only Pinterest Pins, checks that the issue was created by the repository owner, and requires a timezone-aware future time. It posts the result back as an issue comment. To draft instead of schedule, set `mode` to `draft` and remove `scheduled_for`. The image URL must be publicly reachable. The manual Actions form remains available as well.
 
 The Python integration uses Zernio's current v2 SDK. Customer self-service account connection is not part of this lead-research repository; accounts must already be connected in Zernio before using the publishing workflow.
 

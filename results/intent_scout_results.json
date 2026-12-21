@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-21T05:36:09.288998+00:00",
+  "generated_at": "2026-12-21T15:12:28.372049+00:00",
   "signals": [
+    {
+      "signal_id": "intent-7a500e306f92be2c",
+      "source": "targetbox.de",
+      "source_url": "https://targetbox.de/blog/google-unternehmensprofil-optimieren/",
+      "title": "Google Unternehmensprofil optimieren: Der komplette Leitfaden (2026)",
+      "snippet": "Targetbox\nhttps://targetbox.de › blog › google-unternehmensprofil-optimieren\nGoogle Unternehmensprofil optimieren: Der komplette Leitfaden (2026)\n\n15. Nov. 2026 · Das Google Unternehmensprofil (früher Google My Business) entscheidet, ob Kunden Sie in der Google-Suche und …Mehr lesen",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-21T15:12:28.372049+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-dd6b3bc689b63c07",
+      "source": "freelancermap.de",
+      "source_url": "https://www.freelancermap.de/projekte/local-seo",
+      "title": "Local SEO Freelancer Jobs finden | Dezember 2026",
+      "snippet": "freelancermap\nhttps://www.freelancermap.de › projekte › local-seo\nLocal SEO Freelancer Jobs finden | Dezember 2026\n\n1 Projekt im Bereich Local SEO gefunden Neueste neue Projekte zuerst Relevanz zuerst Local SEO Deutschland Alle löschen …Mehr lesen",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 5,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 2,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-21T15:12:28.372049+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-6c61389ac652ae62",
       "source": "seothinking.de",

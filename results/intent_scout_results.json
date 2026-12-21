@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-21T15:12:28.372049+00:00",
+  "generated_at": "2026-12-21T23:00:40.689193+00:00",
   "signals": [
+    {
+      "signal_id": "intent-15a6361ce14bdedd",
+      "source": "fiverr.com",
+      "source_url": "https://www.fiverr.com/niiroai/do-local-seo-and-your-google-business-profile-for-your-german-business?msockid=06b9ddf5882c670625a6c5c3890b666d",
+      "title": "Do local seo and your google business profile for your german ... - Fiverr",
+      "snippet": "fiverr.com\nhttps://www.fiverr.com › niiroai › do-local-seo-and...\nDo local seo and your google business profile for your german ... - Fiverr\n\nFiverr freelancer will provide Local SEO services and do local SEO and your google business profile for your german business …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 4,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 3,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-21T23:00:40.689193+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-ba472b9109cba852",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Local-SEO-Google-Business-Profile-Specialist_~022102093645843100370/",
+      "title": "Local SEO & Google Business Profile Specialist - Freelance Job in ...",
+      "snippet": "upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Local...\nLocal SEO & Google Business Profile Specialist - Freelance Job in ...\n\nWe’re looking for an experienced local SEO specialist to help launch and manage local business marketing assets for multiple …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 7,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 3,
+        "active_intent_hits": 2,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-21T23:00:40.689193+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-7a500e306f92be2c",
       "source": "targetbox.de",

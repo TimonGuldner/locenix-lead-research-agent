@@ -1,9 +1,9 @@
 {
   "agent": "AGENT_15A_INTENT_SCOUT",
-  "last_run_at": "2026-12-21T15:12:26.548806+00:00",
-  "signals_found": 53,
+  "last_run_at": "2026-12-21T23:00:39.720918+00:00",
+  "signals_found": 55,
   "new_signals": 0,
-  "unreviewed": 53,
+  "unreviewed": 55,
   "queries_run": 8,
   "errors": 0,
   "query_errors": [],
@@ -46,6 +46,7 @@
     "serpworks.com",
     "softwareu.de",
     "support.google.com",
+    "targetbox.de",
     "thomasrees.de",
     "upwork.com",
     "webdienster.de"

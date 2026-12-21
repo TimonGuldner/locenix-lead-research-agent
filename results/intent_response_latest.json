@@ -1,8 +1,8 @@
 {
   "state": {
     "agent": "AGENT_15D_INTENT_RESPONSE",
-    "last_run_at": "2026-12-21T15:12:58.204219+00:00",
-    "prepared": 55,
+    "last_run_at": "2026-12-21T23:01:25.255517+00:00",
+    "prepared": 57,
     "new_prepared": 2,
     "pending": 0,
     "sent": 0,
@@ -10,26 +10,6 @@
     "mode": "DRAFT_ONLY"
   },
   "latest_drafts": [
-    {
-      "signal_id": "intent-79d2b059915fff16",
-      "airtable_record_id": null,
-      "tier": "HOT",
-      "source": "support.google.com",
-      "source_url": "https://support.google.com/business/answer/145585?hl=de-DE",
-      "draft": "Hallo, ich bin über deinen Beitrag auf support.google.com gestolpert. Du beschreibst dort sinngemäß: Google Support\nhttps://support.google.com › business › answer\nIhr Unternehmen auf Google finden - Google Unternehmensprofil-Hilfe\nÜbersicht\nProfil finden\nUnternehmen auf Google nicht gefunden\nWichtig: Um Ihr Profil zu finden, müssen Sie sich in dem Google-Konto anmelden, das damit verknüpf…\nSuchen Sie Ihr Profil anhand einer der folgenden Methoden.\n• Geben Sie mein Unternehmen in die Google Suche ein.\n• Suchen Sie in\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
-      "status": "DRAFTED",
-      "prepared_at": "2026-11-26T21:29:45.235480+00:00"
-    },
-    {
-      "signal_id": "intent-4adc9ffca5846c2e",
-      "airtable_record_id": null,
-      "tier": "HOT",
-      "source": "cities.google",
-      "source_url": "https://cities.google/intl/de_ALL/google-business-profile",
-      "draft": "Hallo, ich bin über deinen Beitrag auf cities.google gestolpert. Du beschreibst dort sinngemäß: cities.google\nhttps://cities.google › intl › de_ALL › google-business-profile\nGoogle Unternehmensprofil\n\nGoogle Unternehmensprofil ist ein kostenloses Tool, mit dem Unternehmen und Stadtverwaltungen ihre Onlinepräsenz verwalten …Mehr lesen\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
-      "status": "DRAFTED",
-      "prepared_at": "2026-11-26T21:29:45.235480+00:00"
-    },
     {
       "signal_id": "intent-890843ad0c5696a8",
       "airtable_record_id": null,
@@ -209,6 +189,26 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf freelancermap.de gestolpert. Du beschreibst dort sinngemäß: freelancermap\nhttps://www.freelancermap.de › projekte › local-seo\nLocal SEO Freelancer Jobs finden | Dezember 2026\n\n1 Projekt im Bereich Local SEO gefunden Neueste neue Projekte zuerst Relevanz zuerst Local SEO Deutschland Alle löschen …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-21T15:12:58.204219+00:00"
+    },
+    {
+      "signal_id": "intent-15a6361ce14bdedd",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "fiverr.com",
+      "source_url": "https://www.fiverr.com/niiroai/do-local-seo-and-your-google-business-profile-for-your-german-business?msockid=06b9ddf5882c670625a6c5c3890b666d",
+      "draft": "Hallo, ich bin über deinen Beitrag auf fiverr.com gestolpert. Du beschreibst dort sinngemäß: fiverr.com\nhttps://www.fiverr.com › niiroai › do-local-seo-and...\nDo local seo and your google business profile for your german ... - Fiverr\n\nFiverr freelancer will provide Local SEO services and do local SEO and your google business profile for your german business …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-21T23:01:25.255517+00:00"
+    },
+    {
+      "signal_id": "intent-ba472b9109cba852",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Local-SEO-Google-Business-Profile-Specialist_~022102093645843100370/",
+      "draft": "Hallo, ich bin über deinen Beitrag auf upwork.com gestolpert. Du beschreibst dort sinngemäß: upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Local...\nLocal SEO & Google Business Profile Specialist - Freelance Job in ...\n\nWe’re looking for an experienced local SEO specialist to help launch and manage local business marketing assets for multiple …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2026-12-21T23:01:25.255517+00:00"
     }
   ]
 }

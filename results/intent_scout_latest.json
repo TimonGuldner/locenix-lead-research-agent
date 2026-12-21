@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-21T15:12:26.548806+00:00",
-    "signals_found": 53,
+    "last_run_at": "2026-12-21T23:00:39.720918+00:00",
+    "signals_found": 55,
     "new_signals": 0,
-    "unreviewed": 53,
+    "unreviewed": 55,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -47,6 +47,7 @@
       "serpworks.com",
       "softwareu.de",
       "support.google.com",
+      "targetbox.de",
       "thomasrees.de",
       "upwork.com",
       "webdienster.de"
@@ -63,6 +64,44 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-7a500e306f92be2c",
+      "source": "targetbox.de",
+      "source_url": "https://targetbox.de/blog/google-unternehmensprofil-optimieren/",
+      "title": "Google Unternehmensprofil optimieren: Der komplette Leitfaden (2026)",
+      "snippet": "Targetbox\nhttps://targetbox.de › blog › google-unternehmensprofil-optimieren\nGoogle Unternehmensprofil optimieren: Der komplette Leitfaden (2026)\n\n15. Nov. 2026 · Das Google Unternehmensprofil (früher Google My Business) entscheidet, ob Kunden Sie in der Google-Suche und …Mehr lesen",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 2,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-21T15:12:28.372049+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-dd6b3bc689b63c07",
+      "source": "freelancermap.de",
+      "source_url": "https://www.freelancermap.de/projekte/local-seo",
+      "title": "Local SEO Freelancer Jobs finden | Dezember 2026",
+      "snippet": "freelancermap\nhttps://www.freelancermap.de › projekte › local-seo\nLocal SEO Freelancer Jobs finden | Dezember 2026\n\n1 Projekt im Bereich Local SEO gefunden Neueste neue Projekte zuerst Relevanz zuerst Local SEO Deutschland Alle löschen …Mehr lesen",
+      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
+      "raw_score": 5,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 1,
+        "active_intent_hits": 2,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-21T15:12:28.372049+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-6c61389ac652ae62",
       "source": "seothinking.de",
@@ -496,44 +535,6 @@
         "marketplace_listing": true
       },
       "detected_at": "2026-11-23T20:15:08.465630+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-c669af4db4280647",
-      "source": "drautomation.de",
-      "source_url": "https://drautomation.de/ratgeber/google-unternehmensprofil",
-      "title": "Google Unternehmensprofil: Checkliste 2026 | DR Automation",
-      "snippet": "drautomation.de\nhttps://drautomation.de › ratgeber › google-unternehmensprofil\nGoogle Unternehmensprofil: Checkliste 2026 | DR Automation\n\nEin Google Unternehmensprofil optimieren heißt: alle Angaben vollständig und korrekt eintragen, die passende Hauptkategorie …Mehr lesen\n\nFehlen: FreelancerMuss enthalten: Freelancer",
-      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-      "raw_score": 2,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 1,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-11-23T07:34:12.031283+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-261114290091608d",
-      "source": "support.google.com",
-      "source_url": "https://support.google.com/business/answer/145585?hl=de",
-      "title": "Ihr Unternehmen auf Google finden - Google Unternehmensprofil-Hilfe",
-      "snippet": "Google Support\nhttps://support.google.com › business › answer\nIhr Unternehmen auf Google finden - Google Unternehmensprofil-Hilfe\n\nSo können Sie dafür sorgen, dass (potenzielle) Kunden Ihr Unternehmensprofil auf Google Maps, in der Google Suche und auf …",
-      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-      "raw_score": 3,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 2,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-11-22T17:48:54.745512+00:00",
       "review_status": "PENDING_QA",
       "department": "intent_opportunity_acquisition",
       "browser_fallback": true

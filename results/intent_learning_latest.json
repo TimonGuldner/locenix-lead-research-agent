@@ -1,12 +1,12 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-21T15:12:58.275770+00:00",
+    "last_run_at": "2026-12-21T23:01:25.342214+00:00",
     "status": "OK",
-    "learning_run_count": 340,
-    "evaluated_opportunities": 55,
+    "learning_run_count": 341,
+    "evaluated_opportunities": 57,
     "queries_learned": 5,
-    "sources_learned": 31,
+    "sources_learned": 32,
     "boosted_queries": 5,
     "paused_queries": 0,
     "blocked_domains": 0,
@@ -15,19 +15,19 @@
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-21T15:12:58.275770+00:00",
-    "learning_run_count": 340,
+    "generated_at": "2026-12-21T23:01:25.342214+00:00",
+    "learning_run_count": 341,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
       "verified current opportunity": 1.4,
-      "\"Google Business Profile\" German Local SEO freelancer job": 1.784,
+      "\"Google Business Profile\" German Local SEO freelancer job": 1.785,
       "\"Google Unternehmensprofil\" Freelancer Deutschland": 1.8,
       "\"Local SEO\" Projekt Deutschland Freelancer": 1.8,
       "\"Google Maps\" Ranking Hilfe Unternehmen Deutschland": 1.8
     },
     "source_weights": {
-      "upwork.com": 1.667,
+      "upwork.com": 1.677,
       "local-seo-freelancer.de": 1.8,
       "freelancer.com": 1.8,
       "drweb.de": 1.8,
@@ -57,7 +57,8 @@
       "dosigny.com": 1.8,
       "minimalistisch-design.de": 1.8,
       "seothinking.de": 1.8,
-      "targetbox.de": 1.8
+      "targetbox.de": 1.8,
+      "fiverr.com": 1.8
     },
     "boosted_queries": [
       "\"Google Unternehmensprofil\" Freelancer Deutschland",
@@ -115,15 +116,15 @@
           "qualified_rate": 1.0
         },
         "\"Google Business Profile\" German Local SEO freelancer job": {
-          "samples": 25,
-          "reward": 98.0,
-          "hot": 24,
+          "samples": 27,
+          "reward": 106.0,
+          "hot": 26,
           "warm": 1,
           "watch": 0,
           "reject": 0,
           "positive": 0,
           "negative": 0,
-          "avg_reward": 3.92,
+          "avg_reward": 3.926,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
         },
@@ -169,15 +170,15 @@
       },
       "sources": {
         "upwork.com": {
-          "samples": 12,
-          "reward": 40.0,
-          "hot": 8,
+          "samples": 13,
+          "reward": 44.0,
+          "hot": 9,
           "warm": 4,
           "watch": 0,
           "reject": 0,
           "positive": 0,
           "negative": 0,
-          "avg_reward": 3.333,
+          "avg_reward": 3.385,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
         },
@@ -570,6 +571,19 @@
           "avg_reward": 4.0,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
+        },
+        "fiverr.com": {
+          "samples": 1,
+          "reward": 4.0,
+          "hot": 1,
+          "warm": 0,
+          "watch": 0,
+          "reject": 0,
+          "positive": 0,
+          "negative": 0,
+          "avg_reward": 4.0,
+          "reject_rate": 0.0,
+          "qualified_rate": 1.0
         }
       },
       "providers": {
@@ -587,15 +601,15 @@
           "qualified_rate": 1.0
         },
         "cloud_browser_bing": {
-          "samples": 52,
-          "reward": 206.0,
-          "hot": 51,
+          "samples": 54,
+          "reward": 214.0,
+          "hot": 53,
           "warm": 1,
           "watch": 0,
           "reject": 0,
           "positive": 0,
           "negative": 0,
-          "avg_reward": 3.962,
+          "avg_reward": 3.963,
           "reject_rate": 0.0,
           "qualified_rate": 1.0
         }

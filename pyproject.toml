@@ -11,6 +11,7 @@ dependencies = [
   "browser-use==0.13.10",
   "playwright>=1.55,<2.0",
   "python-dotenv>=1.0,<2.0",
+  "zernio-sdk>=1.6.2,<2.0",
 ]
 
 [tool.setuptools]

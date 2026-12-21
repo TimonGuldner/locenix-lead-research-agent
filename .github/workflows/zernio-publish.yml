@@ -1,0 +1,81 @@
+name: Zernio social publishing
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Create a draft or schedule a future post
+        required: true
+        type: choice
+        options:
+          - draft
+          - schedule
+      platform:
+        description: Destination network
+        required: true
+        type: choice
+        options:
+          - googlebusiness
+          - pinterest
+      account_id:
+        description: Connected account ID from the accounts command
+        required: true
+        type: string
+      content:
+        description: Post text/title and description
+        required: true
+        type: string
+      scheduled_for:
+        description: Future ISO 8601 time with timezone; required for schedule mode
+        required: false
+        type: string
+      media_url:
+        description: Public image URL; required for Pinterest, optional for Google Business
+        required: false
+        type: string
+      title:
+        description: Pinterest Pin title; required for Pinterest
+        required: false
+        type: string
+      board_id:
+        description: Pinterest board ID; required for Pinterest
+        required: false
+        type: string
+      link:
+        description: Destination URL for the Pinterest Pin
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Zernio integration
+        run: python -m pip install "zernio-sdk>=1.6.2,<2.0" "python-dotenv>=1.0,<2.0"
+
+      - name: Create draft or schedule post
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_MODE: ${{ inputs.mode }}
+          ZERNIO_PLATFORM: ${{ inputs.platform }}
+          ZERNIO_ACCOUNT_ID: ${{ inputs.account_id }}
+          ZERNIO_CONTENT: ${{ inputs.content }}
+          ZERNIO_SCHEDULED_FOR: ${{ inputs.scheduled_for }}
+          ZERNIO_MEDIA_URL: ${{ inputs.media_url }}
+          ZERNIO_TITLE: ${{ inputs.title }}
+          ZERNIO_BOARD_ID: ${{ inputs.board_id }}
+          ZERNIO_LINK: ${{ inputs.link }}
+        run: python -m agent.zernio_integration dispatch-env

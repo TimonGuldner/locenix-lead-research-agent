@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.zernio-device.json
+__pycache__/
+*.py[cod]
+.venv/

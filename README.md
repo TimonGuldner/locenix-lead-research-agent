@@ -23,6 +23,25 @@ Add `OPENAI_API_KEY` under Repository Settings -> Secrets and variables -> Actio
 
 The key must never be committed to this repository.
 
+## Zernio social publishing
+The optional Zernio integration can list accounts already connected in your Zernio workspace, create drafts, and schedule future Google Business Profile or Pinterest posts. It is separate from the lead-research workflows and never publishes immediately.
+
+1. Add `ZERNIO_API_KEY` under Repository Settings -> Secrets and variables -> Actions. For local use, set it in your shell or a `.env` file; `.env` is ignored by Git.
+2. Connect the Google Business Profile or Pinterest accounts in Zernio.
+3. Install the SDK locally with `python -m pip install "zernio-sdk>=1.6.2,<2.0" "python-dotenv>=1.0,<2.0"`.
+4. List connected account IDs with `python -m agent.zernio_integration accounts`. For Pinterest, list boards with `python -m agent.zernio_integration destinations --account-id ACCOUNT_ID`.
+5. To create a draft locally:
+
+   ```bash
+   python -m agent.zernio_integration draft --platform googlebusiness --account-id ACCOUNT_ID --content "Your post text"
+   ```
+
+   For Pinterest, add `--media-url https://example.com/pin.jpg --title "Pin title" --board-id BOARD_ID`; `--link https://example.com/page` is optional.
+6. To schedule, use the `schedule` command with `--scheduled-for` set to a future ISO 8601 date/time including its timezone, for example `2027-01-15T09:00:00+01:00`.
+7. Alternatively, run **Zernio social publishing** manually from the GitHub Actions tab. Choose `draft` or `schedule`; scheduled posts require a future time. No automatic workflow trigger is enabled.
+
+The Python integration uses Zernio's current v2 SDK. Customer self-service account connection is not part of this lead-research repository; accounts must already be connected in Zernio before using the publishing workflow.
+
 ## Start a 100-lead run
 1. Add the `OPENAI_API_KEY` Actions secret.
 2. Set `"enabled": true` in `tasks/current_task.json`.

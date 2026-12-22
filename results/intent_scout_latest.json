@@ -1,10 +1,10 @@
 {
   "state": {
     "agent": "AGENT_15A_INTENT_SCOUT",
-    "last_run_at": "2026-12-21T23:00:39.720918+00:00",
-    "signals_found": 55,
+    "last_run_at": "2026-12-22T06:42:36.011542+00:00",
+    "signals_found": 57,
     "new_signals": 0,
-    "unreviewed": 55,
+    "unreviewed": 57,
     "queries_run": 8,
     "errors": 0,
     "query_errors": [],
@@ -31,6 +31,7 @@
       "dosigny.com",
       "drautomation.de",
       "drweb.de",
+      "fiverr.com",
       "freelancer.com",
       "freelancermap.de",
       "janphilipps.de",
@@ -64,6 +65,44 @@
     "site:reddit.com/r/selbststaendig \"Google Unternehmensprofil\""
   ],
   "newest": [
+    {
+      "signal_id": "intent-15a6361ce14bdedd",
+      "source": "fiverr.com",
+      "source_url": "https://www.fiverr.com/niiroai/do-local-seo-and-your-google-business-profile-for-your-german-business?msockid=06b9ddf5882c670625a6c5c3890b666d",
+      "title": "Do local seo and your google business profile for your german ... - Fiverr",
+      "snippet": "fiverr.com\nhttps://www.fiverr.com › niiroai › do-local-seo-and...\nDo local seo and your google business profile for your german ... - Fiverr\n\nFiverr freelancer will provide Local SEO services and do local SEO and your google business profile for your german business …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 4,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 3,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2026-12-21T23:00:40.689193+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
+    {
+      "signal_id": "intent-ba472b9109cba852",
+      "source": "upwork.com",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Local-SEO-Google-Business-Profile-Specialist_~022102093645843100370/",
+      "title": "Local SEO & Google Business Profile Specialist - Freelance Job in ...",
+      "snippet": "upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Local...\nLocal SEO & Google Business Profile Specialist - Freelance Job in ...\n\nWe’re looking for an experienced local SEO specialist to help launch and manage local business marketing assets for multiple …Mehr lesen",
+      "query": "\"Google Business Profile\" German Local SEO freelancer job",
+      "raw_score": 7,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 3,
+        "active_intent_hits": 2,
+        "marketplace_listing": true
+      },
+      "detected_at": "2026-12-21T23:00:40.689193+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true
+    },
     {
       "signal_id": "intent-7a500e306f92be2c",
       "source": "targetbox.de",
@@ -495,44 +534,6 @@
         "relevance_hits": 2,
         "active_intent_hits": 2,
         "marketplace_listing": false
-      },
-      "detected_at": "2026-11-23T20:15:08.465630+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-2c0efdf28f300242",
-      "source": "freelancer.com",
-      "source_url": "https://www.freelancer.com/projects/content-writing/google-business-profile-local-seo",
-      "title": "Google Business Profile & Local SEO - Freelancer",
-      "snippet": "freelancer.com\nhttps://www.freelancer.com › projects › content...\nGoogle Business Profile & Local SEO - Freelancer\n\n22. Sept. 2026 · I have experience in Local SEO and Google Business Profile optimization, with experience helping cafés, …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 6,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 3,
-        "active_intent_hits": 1,
-        "marketplace_listing": true
-      },
-      "detected_at": "2026-11-23T20:15:08.465630+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    },
-    {
-      "signal_id": "intent-8b631a387b3d3477",
-      "source": "upwork.com",
-      "source_url": "https://www.upwork.com/hire/google-business-profile-experts/",
-      "title": "Best Freelance Google Business Profile Experts for Hire (Nov 2026 ...",
-      "snippet": "upwork.com\nhttps://www.upwork.com › hire › google-business-profile-experts\nBest Freelance Google Business Profile Experts for Hire (Nov 2026 ...\n\nWhether you need help setting up your Google Business Profile, improving your local SEO, fixing a WordPress website, or creating …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 7,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 3,
-        "active_intent_hits": 2,
-        "marketplace_listing": true
       },
       "detected_at": "2026-11-23T20:15:08.465630+00:00",
       "review_status": "PENDING_QA",

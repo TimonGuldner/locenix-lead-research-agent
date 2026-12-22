@@ -1,22 +1,22 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-22T06:43:42.810107+00:00",
+    "last_run_at": "2026-12-22T15:53:36.577150+00:00",
     "status": "OK",
-    "learning_run_count": 342,
+    "learning_run_count": 343,
     "evaluated_opportunities": 57,
     "queries_learned": 5,
     "sources_learned": 32,
     "boosted_queries": 5,
     "paused_queries": 0,
     "blocked_domains": 0,
-    "provider_cooldowns": 0,
+    "provider_cooldowns": 2,
     "errors": 0
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-22T06:43:42.810107+00:00",
-    "learning_run_count": 342,
+    "generated_at": "2026-12-22T15:53:36.577150+00:00",
+    "learning_run_count": 343,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -71,11 +71,18 @@
     "blocked_domains": [],
     "provider_policy": {
       "jina_search": {
-        "fail_streak": 59,
-        "cooldown": false,
-        "probe_due": true,
-        "last_errors": 0,
+        "fail_streak": 60,
+        "cooldown": true,
+        "probe_due": false,
+        "last_errors": 7,
         "last_hits": 0
+      },
+      "verified_seed": {
+        "fail_streak": 0,
+        "cooldown": false,
+        "probe_due": false,
+        "last_errors": 0,
+        "last_hits": 3
       },
       "duckduckgo": {
         "fail_streak": 2,
@@ -85,18 +92,11 @@
         "last_hits": 0
       },
       "reddit_api": {
-        "fail_streak": 59,
-        "cooldown": false,
-        "probe_due": true,
-        "last_errors": 0,
-        "last_hits": 0
-      },
-      "verified_seed": {
-        "fail_streak": 0,
-        "cooldown": false,
+        "fail_streak": 60,
+        "cooldown": true,
         "probe_due": false,
-        "last_errors": 0,
-        "last_hits": 3
+        "last_errors": 3,
+        "last_hits": 0
       }
     },
     "minimum_samples_before_pause": 5,

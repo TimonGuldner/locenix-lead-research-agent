@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 126,
-  "focus": "exploration",
-  "exploration": true,
+  "learning_run_count": 127,
+  "focus": "industry_exploitation",
+  "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Siegburg",
-    "Sankt Augustin",
-    "Wuppertal"
+    "Wiesbaden",
+    "Wuppertal",
+    "Muenchen"
   ],
   "selected_industries": [
-    "Umzugsunternehmen"
+    "Tierarzt"
   ],
   "selected_pairs": [
     {
-      "city": "Siegburg",
-      "industry": "Umzugsunternehmen",
-      "query": "Umzugsunternehmen Siegburg"
-    },
-    {
-      "city": "Sankt Augustin",
-      "industry": "Umzugsunternehmen",
-      "query": "Umzugsunternehmen Sankt Augustin"
+      "city": "Wiesbaden",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Wiesbaden"
     },
     {
       "city": "Wuppertal",
-      "industry": "Umzugsunternehmen",
-      "query": "Umzugsunternehmen Wuppertal"
+      "industry": "Tierarzt",
+      "query": "Tierarzt Wuppertal"
+    },
+    {
+      "city": "Muenchen",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Muenchen"
     }
   ],
   "queries_per_run": 3

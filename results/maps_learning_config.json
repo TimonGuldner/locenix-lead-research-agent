@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-  "generated_at": "2026-12-20T12:32:50.243849+00:00",
-  "learning_run_count": 126,
+  "generated_at": "2026-12-22T14:17:36.491872+00:00",
+  "learning_run_count": 127,
   "mode": "SAFE_OUTCOME_LEARNING",
   "principle": "Optimize Google Maps research toward downstream sales quality, not raw lead count; never rewrite code or relax safety/legal guardrails.",
   "exploration_share": 0.15,
@@ -14,7 +14,7 @@
     "Immobilienmakler": 1.142,
     "Sanitaer Heizung": 1.12,
     "Elektriker": 1.0,
-    "Physiotherapie": 1.21,
+    "Physiotherapie": 1.211,
     "Nagelstudio": 1.13,
     "Fahrschule": 1.102,
     "Kosmetikstudio": 1.174,

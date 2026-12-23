@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 127,
-  "focus": "industry_exploitation",
+  "learning_run_count": 128,
+  "focus": "city_exploitation",
   "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Wiesbaden",
-    "Wuppertal",
     "Muenchen"
   ],
   "selected_industries": [
-    "Tierarzt"
+    "Logopaedie",
+    "Maler",
+    "Personal Training"
   ],
   "selected_pairs": [
     {
-      "city": "Wiesbaden",
-      "industry": "Tierarzt",
-      "query": "Tierarzt Wiesbaden"
-    },
-    {
-      "city": "Wuppertal",
-      "industry": "Tierarzt",
-      "query": "Tierarzt Wuppertal"
+      "city": "Muenchen",
+      "industry": "Logopaedie",
+      "query": "Logopaedie Muenchen"
     },
     {
       "city": "Muenchen",
-      "industry": "Tierarzt",
-      "query": "Tierarzt Muenchen"
+      "industry": "Maler",
+      "query": "Maler Muenchen"
+    },
+    {
+      "city": "Muenchen",
+      "industry": "Personal Training",
+      "query": "Personal Training Muenchen"
     }
   ],
   "queries_per_run": 3

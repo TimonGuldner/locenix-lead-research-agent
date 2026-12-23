@@ -8,30 +8,25 @@
     "auto_reply_enabled": true,
     "received_scanned": 7,
     "handled": 0,
-    "unmatched": 1,
-    "duplicates_skipped": 6,
+    "unmatched": 0,
+    "duplicates_skipped": 7,
     "errors": 0,
     "positive_replies": 0,
     "trial_interest": 0,
     "human_reviews_required": 0,
     "processed_message_ids_total": 33,
-    "last_run_at": "2026-12-23T15:12:02.592676+00:00"
+    "last_run_at": "2026-12-23T20:40:57.461349+00:00"
   },
   "handled": [],
-  "unmatched": [
-    {
-      "message_id": "<47c0c0a3d78bfd229b4dfa76aa2d23b90893daee-10041445-110994218@google.com>",
-      "from": "businessprofile-noreply@google.com",
-      "subject": "Joey's Hausmeisterservice an Neujahr geöffnet?"
-    }
-  ],
+  "unmatched": [],
   "duplicates": [
     "<ef44ee87a6c16053487ee72f8f2d6e82a10f5ebb-20419513-337030291@google.com>",
     "<7fc51e73d4bb287d7169a4d9fc322f3b3a087b6c-20428653-337030291@google.com>",
     "<c48a2723ac625f22255e11b763aefc877bdad63f-20155512-110937460@google.com>",
     "<81612b6f69ff011e1f06018705252826b995379d-20421356-111932044@google.com>",
     "<92925038d76dce6fad9631d0e74bbf1a4840f049-20420101-337030291@google.com>",
-    "<33226f7df36e29d47bc13b417bc01fa4779b2ca9-10041445-110994218@google.com>"
+    "<33226f7df36e29d47bc13b417bc01fa4779b2ca9-10041445-110994218@google.com>",
+    "<47c0c0a3d78bfd229b4dfa76aa2d23b90893daee-10041445-110994218@google.com>"
   ],
   "errors": []
 }

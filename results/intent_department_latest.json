@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_15_INTENT_OPPORTUNITY_HEAD",
   "parent": "AGENT_0_LOCENIX_CEO",
-  "generated_at": "2026-12-24T06:01:34.033829+00:00",
+  "generated_at": "2026-12-24T13:50:39.489698+00:00",
   "department_status": "ATTENTION",
   "next_agent": "intent_qa",
   "reason": "intent_qa reports unresolved errors and should be inspected before scaling.",
@@ -18,8 +18,8 @@
     "paid_customers": 0,
     "browser_fallback_added": 0,
     "browser_stale_removed": 0,
-    "transport_errors_recovered": 11,
-    "learning_runs": 349,
+    "transport_errors_recovered": 0,
+    "learning_runs": 350,
     "learning_queries": 5,
     "learning_sources": 32,
     "learning_boosted_queries": 5,
@@ -31,71 +31,23 @@
   "children": {
     "intent_scout": {
       "agent": "AGENT_15A_INTENT_SCOUT",
-      "last_run_at": "2026-12-24T06:00:23.454282+00:00",
+      "last_run_at": "2026-12-24T13:49:51.545264+00:00",
       "signals_found": 57,
       "new_signals": 0,
       "unreviewed": 57,
-      "queries_run": 11,
-      "errors": 11,
-      "query_errors": [
-        {
-          "provider": "reddit_api",
-          "query": "Google Unternehmensprofil",
-          "error": "HTTP Error 403: Blocked"
-        },
-        {
-          "provider": "reddit_api",
-          "query": "Google Maps Local SEO",
-          "error": "HTTP Error 403: Blocked"
-        },
-        {
-          "provider": "reddit_api",
-          "query": "Google Business Profile",
-          "error": "HTTP Error 403: Blocked"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Google Maps\" Ranking Hilfe Unternehmen Deutschland",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "\"Google Business Profile\" German Local SEO freelancer job",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "site:upwork.com/freelance-jobs \"Google Business Profile\" German",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "site:upwork.com/freelance-jobs \"Local SEO\" Germany",
-          "error": "HTTP Error 401: Unauthorized"
-        },
-        {
-          "provider": "jina_search",
-          "query": "site:freelancermap.de \"Local SEO\"",
-          "error": "HTTP Error 401: Unauthorized"
-        }
-      ],
+      "queries_run": 8,
+      "errors": 0,
+      "query_errors": [],
       "provider_hits": {
         "verified_seed": 3,
         "reddit_api": 0,
         "jina_search": 0,
         "duckduckgo": 0
       },
-      "providers_skipped_by_learning": [],
+      "providers_skipped_by_learning": [
+        "jina_search",
+        "reddit_api"
+      ],
       "learning_config_used": true,
       "sources": [
         "3webseiten.de",
@@ -134,7 +86,7 @@
     },
     "browser_fallback": {
       "agent": "AGENT_15A_BROWSER_FALLBACK",
-      "last_run_at": "2026-12-24T06:00:25.283411+00:00",
+      "last_run_at": "2026-12-24T13:49:52.253248+00:00",
       "status": "OK",
       "signals_added": 0,
       "stale_signals_removed": 0,
@@ -148,7 +100,7 @@
     },
     "intent_qa": {
       "agent": "AGENT_15B_INTENT_QA",
-      "last_run_at": "2026-12-24T06:00:36.623723+00:00",
+      "last_run_at": "2026-12-24T13:49:55.550354+00:00",
       "pending": 0,
       "hot": 53,
       "warm": 4,
@@ -162,7 +114,7 @@
     "platform_access": {},
     "intent_response": {
       "agent": "AGENT_15D_INTENT_RESPONSE",
-      "last_run_at": "2026-12-24T06:01:17.058852+00:00",
+      "last_run_at": "2026-12-24T13:50:23.357184+00:00",
       "prepared": 57,
       "new_prepared": 0,
       "pending": 0,
@@ -173,9 +125,9 @@
     "intent_conversation": {},
     "intent_learning": {
       "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-      "last_run_at": "2026-12-24T06:01:17.405517+00:00",
+      "last_run_at": "2026-12-24T13:50:23.428504+00:00",
       "status": "OK",
-      "learning_run_count": 349,
+      "learning_run_count": 350,
       "evaluated_opportunities": 57,
       "queries_learned": 5,
       "sources_learned": 32,

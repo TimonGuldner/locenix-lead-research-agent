@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 128,
-  "focus": "city_exploitation",
+  "learning_run_count": 129,
+  "focus": "industry_exploitation",
   "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Muenchen"
+    "Muenchen",
+    "Hamburg",
+    "Koeln"
   ],
   "selected_industries": [
-    "Logopaedie",
-    "Maler",
-    "Personal Training"
+    "Tierarzt"
   ],
   "selected_pairs": [
     {
       "city": "Muenchen",
-      "industry": "Logopaedie",
-      "query": "Logopaedie Muenchen"
+      "industry": "Tierarzt",
+      "query": "Tierarzt Muenchen"
     },
     {
-      "city": "Muenchen",
-      "industry": "Maler",
-      "query": "Maler Muenchen"
+      "city": "Hamburg",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Hamburg"
     },
     {
-      "city": "Muenchen",
-      "industry": "Personal Training",
-      "query": "Personal Training Muenchen"
+      "city": "Koeln",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Koeln"
     }
   ],
   "queries_per_run": 3

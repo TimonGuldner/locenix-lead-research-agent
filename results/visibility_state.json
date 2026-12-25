@@ -1,5 +1,5 @@
 {
-  "runs": 179,
+  "runs": 180,
   "processed_ids": [
     "360°zahn - zahnarzt düsseldorf|duesseldorf|https://www.360gradzahn.de/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
     "alldent zahnzentrum münchen ost|muenchen|https://www.alldent-zahnzentrum.de/",
@@ -127,6 +127,7 @@
     "wassa & plieske sanitär heizung|muenchen|https://www.wp-sanitaer.de/",
     "welbemi - wellness beauty mind - kosmetikstudio hamburg|hamburg|http://www.welbemi.de/",
     "wohlfühlen in hamburg/ massagepraxis christiane kirsten|hamburg|http://www.wohlfuehlen-in-hamburg.com/",
+    "zahnarzt dr. jörg burger & kollegen | zahnarztpraxis münchen maxvorstadt|muenchen|https://www.zahnarzt-burger.de/",
     "zahnarzt düsseldorf - dr. dirk stolley|duesseldorf|https://www.zahnarzt-duesseldorf.dental/?utm_source=google&utm_medium=maps&utm_campaign=local",
     "zahnarzt hamburg - dental21|hamburg|https://www.dental21-europapassage.de/?utm_medium=directory&utm_source=google&utm_campaign=bookings_directory_google",
     "zahnarzt lentrodt münchen (privatpraxis)|muenchen|https://zahnarztlentrodt.de/",
@@ -143,12 +144,11 @@
     "zimmermann sanitär, heizung und umwelttechnik|berlin|https://www.zimmermann-installation.de/",
     "ästhetik hamburg|hamburg|https://aesthetikhamburg.de/"
   ],
-  "processed_count": 141,
-  "last_batch_count": 0,
+  "processed_count": 142,
+  "last_batch_count": 1,
   "remaining_eligible": 0,
-  "weak_visibility_total": 99,
+  "weak_visibility_total": 100,
   "email_gate_rejected_count": 38,
   "downstream_email_gate_violations": 0,
-  "email_gate_rule": "NO_RESEARCHED_PUBLIC_EMAIL_NO_VISIBILITY_ANALYSIS",
-  "legacy_visibility_rows_purged": 0
+  "email_gate_rule": "NO_RESEARCHED_PUBLIC_EMAIL_NO_VISIBILITY_ANALYSIS"
 }

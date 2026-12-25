@@ -1,22 +1,22 @@
 {
   "state": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-25T06:00:01.714912+00:00",
-    "status": "OK",
-    "learning_run_count": 353,
+    "last_run_at": "2026-12-25T13:43:20.819572+00:00",
+    "status": "PARTIAL",
+    "learning_run_count": 354,
     "evaluated_opportunities": 57,
     "queries_learned": 5,
     "sources_learned": 32,
     "boosted_queries": 5,
     "paused_queries": 0,
     "blocked_domains": 0,
-    "provider_cooldowns": 2,
-    "errors": 0
+    "provider_cooldowns": 0,
+    "errors": 1
   },
   "config": {
     "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-25T06:00:01.714912+00:00",
-    "learning_run_count": 353,
+    "generated_at": "2026-12-25T13:43:20.819572+00:00",
+    "learning_run_count": 354,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
     "query_weights": {
@@ -79,8 +79,15 @@
       },
       "reddit_api": {
         "fail_streak": 61,
-        "cooldown": true,
-        "probe_due": false,
+        "cooldown": false,
+        "probe_due": true,
+        "last_errors": 0,
+        "last_hits": 0
+      },
+      "jina_search": {
+        "fail_streak": 61,
+        "cooldown": false,
+        "probe_due": true,
         "last_errors": 0,
         "last_hits": 0
       },
@@ -90,13 +97,6 @@
         "probe_due": false,
         "last_errors": 0,
         "last_hits": 3
-      },
-      "jina_search": {
-        "fail_streak": 61,
-        "cooldown": true,
-        "probe_due": false,
-        "last_errors": 0,
-        "last_hits": 0
       }
     },
     "minimum_samples_before_pause": 5,
@@ -616,5 +616,5 @@
       }
     }
   },
-  "airtable_error": null
+  "airtable_error": "HTTP Error 429: Too Many Requests"
 }

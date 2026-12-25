@@ -1,14 +1,14 @@
 {
   "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-  "last_run_at": "2026-12-25T06:00:01.714912+00:00",
-  "status": "OK",
-  "learning_run_count": 353,
+  "last_run_at": "2026-12-25T13:43:20.819572+00:00",
+  "status": "PARTIAL",
+  "learning_run_count": 354,
   "evaluated_opportunities": 57,
   "queries_learned": 5,
   "sources_learned": 32,
   "boosted_queries": 5,
   "paused_queries": 0,
   "blocked_domains": 0,
-  "provider_cooldowns": 2,
-  "errors": 0
+  "provider_cooldowns": 0,
+  "errors": 1
 }

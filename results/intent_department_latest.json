@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_15_INTENT_OPPORTUNITY_HEAD",
   "parent": "AGENT_0_LOCENIX_CEO",
-  "generated_at": "2026-12-25T06:00:08.618816+00:00",
+  "generated_at": "2026-12-25T13:43:20.915919+00:00",
   "department_status": "ATTENTION",
   "next_agent": "intent_qa",
   "reason": "intent_qa reports unresolved errors and should be inspected before scaling.",
@@ -19,19 +19,19 @@
     "browser_fallback_added": 0,
     "browser_stale_removed": 0,
     "transport_errors_recovered": 0,
-    "learning_runs": 353,
+    "learning_runs": 354,
     "learning_queries": 5,
     "learning_sources": 32,
     "learning_boosted_queries": 5,
     "learning_paused_queries": 0,
-    "learning_provider_cooldowns": 2,
+    "learning_provider_cooldowns": 0,
     "human_action_required": 0,
-    "errors": 54
+    "errors": 59
   },
   "children": {
     "intent_scout": {
       "agent": "AGENT_15A_INTENT_SCOUT",
-      "last_run_at": "2026-12-25T05:59:38.235362+00:00",
+      "last_run_at": "2026-12-25T13:43:13.853462+00:00",
       "signals_found": 57,
       "new_signals": 0,
       "unreviewed": 57,
@@ -86,7 +86,7 @@
     },
     "browser_fallback": {
       "agent": "AGENT_15A_BROWSER_FALLBACK",
-      "last_run_at": "2026-12-25T05:59:39.196028+00:00",
+      "last_run_at": "2026-12-25T13:43:14.816423+00:00",
       "status": "OK",
       "signals_added": 0,
       "stale_signals_removed": 0,
@@ -100,21 +100,21 @@
     },
     "intent_qa": {
       "agent": "AGENT_15B_INTENT_QA",
-      "last_run_at": "2026-12-25T05:59:42.332573+00:00",
+      "last_run_at": "2026-12-25T13:43:18.046192+00:00",
       "pending": 0,
       "hot": 53,
       "warm": 4,
       "watch": 0,
       "rejected": 4,
       "airtable_created": 0,
-      "airtable_updated": 4,
+      "airtable_updated": 0,
       "quarantined": 4,
-      "errors": 54
+      "errors": 58
     },
     "platform_access": {},
     "intent_response": {
       "agent": "AGENT_15D_INTENT_RESPONSE",
-      "last_run_at": "2026-12-25T06:00:01.633164+00:00",
+      "last_run_at": "2026-12-25T13:43:20.744977+00:00",
       "prepared": 57,
       "new_prepared": 0,
       "pending": 0,
@@ -125,17 +125,17 @@
     "intent_conversation": {},
     "intent_learning": {
       "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-      "last_run_at": "2026-12-25T06:00:01.714912+00:00",
-      "status": "OK",
-      "learning_run_count": 353,
+      "last_run_at": "2026-12-25T13:43:20.819572+00:00",
+      "status": "PARTIAL",
+      "learning_run_count": 354,
       "evaluated_opportunities": 57,
       "queries_learned": 5,
       "sources_learned": 32,
       "boosted_queries": 5,
       "paused_queries": 0,
       "blocked_domains": 0,
-      "provider_cooldowns": 2,
-      "errors": 0
+      "provider_cooldowns": 0,
+      "errors": 1
     }
   },
   "source_of_truth": "Airtable Leads",

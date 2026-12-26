@@ -1,58 +1,7 @@
 {
-  "results": [
-    {
-      "lead_id": "zahnarzt dr. jörg burger & kollegen | zahnarztpraxis münchen maxvorstadt|muenchen|https://www.zahnarzt-burger.de/",
-      "company_name": "Zahnarzt Dr. Jörg Burger & Kollegen | Zahnarztpraxis München Maxvorstadt",
-      "industry": "Zahnarzt",
-      "city": "Muenchen",
-      "email": "termine@zahnarzt-burger.de",
-      "email_verification_status": "PUBLICLY_OBSERVED",
-      "deep_qa_decision": "FINAL_A",
-      "deep_qa_score": 96,
-      "visibility_tests": [
-        {
-          "query": "Zahnarzt Muenchen",
-          "status": "NOT_OBSERVED_IN_CHECKED_RESULTS",
-          "observed_position": null,
-          "results_checked": 8,
-          "competitors_ahead": [
-            "AllDent Zahnzentrum München",
-            "dent + face Zahnzentrum München",
-            "Zahngesundheitszentrum Dr. Berand",
-            "Zahnarzt München am Marienplatz - Dr. Tomas Hoischen & Dr. Matthias Kelch",
-            "Zahnärzte am Gärtnerplatz 1"
-          ],
-          "evidence": "Business was not observed among the first 8 Maps results returned in this run. This is not a universal ranking claim."
-        },
-        {
-          "query": "Zahnarzt in Muenchen",
-          "status": "NOT_OBSERVED_IN_CHECKED_RESULTS",
-          "observed_position": null,
-          "results_checked": 8,
-          "competitors_ahead": [
-            "AllDent Zahnzentrum München",
-            "dent + face Zahnzentrum München",
-            "Zahngesundheitszentrum Dr. Berand",
-            "Zahnarzt Stachus München Innenstadt - Munich Dental Works",
-            "Zahnarzt München - Dental21"
-          ],
-          "evidence": "Business was not observed among the first 8 Maps results returned in this run. This is not a universal ranking claim."
-        }
-      ],
-      "weak_visibility_observed": true,
-      "visibility_opportunity_score": 10,
-      "visibility_evidence": [
-        "Business was not observed among the first 8 Maps results returned in this run. This is not a universal ranking claim.",
-        "Business was not observed among the first 8 Maps results returned in this run. This is not a universal ranking claim."
-      ],
-      "visibility_date": "2026-12-25",
-      "visibility_agent": "LOCENIX_MAPS_VISIBILITY_AGENT_V2_EMAIL_GATE",
-      "claim_scope": "Observed search-result positions only; no universal or persistent ranking claim.",
-      "outreach_status": "NOT_CONTACTED"
-    }
-  ],
+  "results": [],
   "state": {
-    "runs": 180,
+    "runs": 181,
     "processed_ids": [
       "360°zahn - zahnarzt düsseldorf|duesseldorf|https://www.360gradzahn.de/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
       "alldent zahnzentrum münchen ost|muenchen|https://www.alldent-zahnzentrum.de/",
@@ -198,7 +147,7 @@
       "ästhetik hamburg|hamburg|https://aesthetikhamburg.de/"
     ],
     "processed_count": 142,
-    "last_batch_count": 1,
+    "last_batch_count": 0,
     "remaining_eligible": 0,
     "weak_visibility_total": 100,
     "email_gate_rejected_count": 38,

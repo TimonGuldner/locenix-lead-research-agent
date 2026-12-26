@@ -31,7 +31,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -66,7 +66,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -100,7 +100,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -135,7 +135,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -170,7 +170,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -205,7 +205,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -240,7 +240,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -275,7 +275,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -309,7 +309,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -326,24 +326,25 @@
       "email_found_at": "2026-12-25T14:09:24.129219+00:00",
       "deep_qa_decision": "FINAL_A",
       "deep_qa_score": 96,
-      "visibility_checked": false,
-      "weak_visibility_observed": null,
-      "visibility_opportunity_score": null,
+      "visibility_checked": true,
+      "weak_visibility_observed": true,
+      "visibility_opportunity_score": 10,
       "priority_score": 100,
       "sales_tier": "A",
       "primary_pitch": "Online booking/appointment link observed on website.",
       "why_now": [
         "Online booking/appointment link observed on website.",
-        "Business website links to at least one social profile."
+        "Business website links to at least one social profile.",
+        "Business was not observed among the first 8 Maps results returned in this run. This is not a universal ranking claim."
       ],
       "proof_1": "Online booking/appointment link observed on website.",
       "proof_2": "Business website links to at least one social profile.",
-      "proof_3": null,
+      "proof_3": "Business was not observed among the first 8 Maps results returned in this run. This is not a universal ranking claim.",
       "next_action": "PRIORITY_SALES_REVIEW",
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -377,7 +378,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -412,7 +413,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -447,7 +448,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -481,7 +482,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -516,7 +517,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -551,7 +552,7 @@
       "airtable_ready": true,
       "airtable_sync_status": "SYNC_ERROR",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -585,7 +586,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -619,7 +620,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -653,7 +654,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -687,7 +688,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -721,7 +722,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -755,7 +756,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -789,7 +790,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -823,7 +824,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     },
@@ -857,7 +858,7 @@
       "airtable_ready": false,
       "airtable_sync_status": "NOT_READY",
       "outreach_status": "NOT_CONTACTED",
-      "queue_date": "2026-12-25",
+      "queue_date": "2026-12-26",
       "queue_agent": "LOCENIX_SALES_QUEUE_AGENT_V6_HARD_EMAIL_GATE",
       "compliance_note": "Hard gate: a researched public business email with PUBLICLY_OBSERVED/VERIFIED status is required before Sales Queue entry."
     }
@@ -928,8 +929,8 @@
     ],
     "priority_a_count": 142,
     "priority_b_count": 0,
-    "visibility_pending_count": 1,
-    "last_run_date": "2026-12-25",
+    "visibility_pending_count": 0,
+    "last_run_date": "2026-12-26",
     "email_gate_rule": "NO_RESEARCHED_PUBLIC_EMAIL_NO_DOWNSTREAM_HANDOFF"
   }
 }

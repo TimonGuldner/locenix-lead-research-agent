@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 130,
-  "focus": "city_exploitation",
+  "learning_run_count": 131,
+  "focus": "industry_exploitation",
   "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Muenchen"
+    "Koeln",
+    "Duesseldorf",
+    "Berlin"
   ],
   "selected_industries": [
-    "Personal Training",
-    "Tierarzt",
-    "Zahnarzt"
+    "Tierarzt"
   ],
   "selected_pairs": [
     {
-      "city": "Muenchen",
-      "industry": "Personal Training",
-      "query": "Personal Training Muenchen"
-    },
-    {
-      "city": "Muenchen",
+      "city": "Koeln",
       "industry": "Tierarzt",
-      "query": "Tierarzt Muenchen"
+      "query": "Tierarzt Koeln"
     },
     {
-      "city": "Muenchen",
-      "industry": "Zahnarzt",
-      "query": "Zahnarzt Muenchen"
+      "city": "Duesseldorf",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Duesseldorf"
+    },
+    {
+      "city": "Berlin",
+      "industry": "Tierarzt",
+      "query": "Tierarzt Berlin"
     }
   ],
   "queries_per_run": 3

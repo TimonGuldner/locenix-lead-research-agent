@@ -1,11 +1,11 @@
 {
   "state": {
     "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-    "last_run_at": "2026-12-25T13:59:17.678019+00:00",
+    "last_run_at": "2026-12-26T13:23:01.678846+00:00",
     "status": "PARTIAL",
-    "learning_run_count": 130,
-    "research_leads_evaluated": 203,
-    "leads_with_downstream_evidence": 183,
+    "learning_run_count": 131,
+    "research_leads_evaluated": 204,
+    "leads_with_downstream_evidence": 184,
     "airtable_leads_deduped": 0,
     "industries_learned": 21,
     "cities_learned": 31,
@@ -20,26 +20,26 @@
   },
   "learning": {
     "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-    "generated_at": "2026-12-25T13:59:17.678019+00:00",
-    "learning_run_count": 130,
+    "generated_at": "2026-12-26T13:23:01.678846+00:00",
+    "learning_run_count": 131,
     "mode": "SAFE_OUTCOME_LEARNING",
     "principle": "Optimize Google Maps research toward downstream sales quality, not raw lead count; never rewrite code or relax safety/legal guardrails.",
     "exploration_share": 0.15,
     "minimum_samples_before_downweight": 5,
     "minimum_samples_before_boost": 2,
     "industry_weights": {
-      "Zahnarzt": 1.281,
-      "Autowerkstatt": 1.162,
+      "Zahnarzt": 1.282,
+      "Autowerkstatt": 1.161,
       "Tierarzt": 1.283,
       "Immobilienmakler": 1.142,
       "Sanitaer Heizung": 1.12,
       "Elektriker": 1.0,
-      "Physiotherapie": 1.203,
+      "Physiotherapie": 1.198,
       "Nagelstudio": 1.13,
       "Fahrschule": 1.102,
       "Kosmetikstudio": 1.174,
       "Podologie": 1.055,
-      "Friseur": 1.254,
+      "Friseur": 1.253,
       "Hundefriseur": 1.053,
       "Massagepraxis": 1.038,
       "Umzugsunternehmen": 1.107,
@@ -51,8 +51,8 @@
       "Barbershop": 1.0
     },
     "city_weights": {
-      "Muenchen": 1.293,
-      "Berlin": 1.172,
+      "Muenchen": 1.294,
+      "Berlin": 1.17,
       "Hamburg": 1.278,
       "Bonn": 1.0,
       "Potsdam": 1.04,
@@ -124,11 +124,11 @@
     ],
     "industry_stats": {
       "Zahnarzt": {
-        "samples": 24,
-        "reward": 104.35,
-        "avg_reward": 4.348,
-        "positive_rate": 0.75,
-        "negative_rate": 0.042
+        "samples": 25,
+        "reward": 110.95,
+        "avg_reward": 4.438,
+        "positive_rate": 0.76,
+        "negative_rate": 0.04
       },
       "Autowerkstatt": {
         "samples": 7,
@@ -273,10 +273,10 @@
     },
     "city_stats": {
       "Muenchen": {
-        "samples": 33,
-        "reward": 153.45,
-        "avg_reward": 4.65,
-        "positive_rate": 0.758,
+        "samples": 34,
+        "reward": 160.05,
+        "avg_reward": 4.707,
+        "positive_rate": 0.765,
         "negative_rate": 0.0
       },
       "Berlin": {
@@ -492,10 +492,10 @@
     },
     "pair_stats": {
       "Zahnarzt|Muenchen": {
-        "samples": 15,
-        "reward": 76.45,
-        "avg_reward": 5.097,
-        "positive_rate": 0.867,
+        "samples": 16,
+        "reward": 83.05,
+        "avg_reward": 5.191,
+        "positive_rate": 0.875,
         "negative_rate": 0.0
       },
       "Autowerkstatt|Berlin": {
@@ -1075,24 +1075,24 @@
         "negative_rate": 0.0
       },
       "reviews_unknown": {
-        "samples": 24,
-        "reward": 88.1,
-        "avg_reward": 3.671,
-        "positive_rate": 0.667,
-        "negative_rate": 0.042
+        "samples": 25,
+        "reward": 94.7,
+        "avg_reward": 3.788,
+        "positive_rate": 0.68,
+        "negative_rate": 0.04
       },
       "gap_150_plus": {
-        "samples": 105,
-        "reward": 474.4,
-        "avg_reward": 4.518,
-        "positive_rate": 0.743,
+        "samples": 106,
+        "reward": 481.0,
+        "avg_reward": 4.538,
+        "positive_rate": 0.745,
         "negative_rate": 0.0
       },
       "website_ready": {
-        "samples": 203,
-        "reward": 759.8,
-        "avg_reward": 3.743,
-        "positive_rate": 0.645,
+        "samples": 204,
+        "reward": 766.4,
+        "avg_reward": 3.757,
+        "positive_rate": 0.647,
         "negative_rate": 0.005
       },
       "email_missing": {
@@ -1103,11 +1103,11 @@
         "negative_rate": 0.017
       },
       "rating_4.8_plus": {
-        "samples": 133,
-        "reward": 496.6,
-        "avg_reward": 3.734,
-        "positive_rate": 0.654,
-        "negative_rate": 0.008
+        "samples": 134,
+        "reward": 503.2,
+        "avg_reward": 3.755,
+        "positive_rate": 0.657,
+        "negative_rate": 0.007
       },
       "reviews_0_29": {
         "samples": 36,
@@ -1131,10 +1131,10 @@
         "negative_rate": 0.0
       },
       "email_observed": {
-        "samples": 144,
-        "reward": 672.2,
-        "avg_reward": 4.668,
-        "positive_rate": 0.833,
+        "samples": 145,
+        "reward": 678.8,
+        "avg_reward": 4.681,
+        "positive_rate": 0.834,
         "negative_rate": 0.0
       },
       "rating_under_4.0": {

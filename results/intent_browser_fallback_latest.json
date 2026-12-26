@@ -1,7 +1,7 @@
 {
   "state": {
     "agent": "AGENT_15A_BROWSER_FALLBACK",
-    "last_run_at": "2026-12-25T23:58:42.193580+00:00",
+    "last_run_at": "2026-12-26T05:50:17.873953+00:00",
     "status": "PARTIAL",
     "signals_added": 0,
     "stale_signals_removed": 0,
@@ -27,12 +27,12 @@
   "blockers": [],
   "errors": [
     {
-      "query": "\"Local SEO\" Projekt Deutschland Freelancer",
-      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=%22Local%20SEO%22%20Projekt%20Deutschland%20Freelancer\nCall log:\n  - navigating to \"https://www.bing.com/search?q=%22Local%20SEO%22%20Projekt%20Deutschland%20Freelancer\", waiting until \"domcontentloaded\"\n"
+      "query": "site:upwork.com/freelance-jobs \"Google Business Profile\" German",
+      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=site%3Aupwork.com/freelance-jobs%20%22Google%20Business%20Profile%22%20German\nCall log:\n  - navigating to \"https://www.bing.com/search?q=site%3Aupwork.com/freelance-jobs%20%22Google%20Business%20Profile%22%20German\", waiting until \"domcont"
     },
     {
-      "query": "site:upwork.com/freelance-jobs \"Local SEO\" Germany",
-      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=site%3Aupwork.com/freelance-jobs%20%22Local%20SEO%22%20Germany\nCall log:\n  - navigating to \"https://www.bing.com/search?q=site%3Aupwork.com/freelance-jobs%20%22Local%20SEO%22%20Germany\", waiting until \"domcontentloaded\"\n"
+      "query": "site:freelancermap.de \"Local SEO\"",
+      "error": "Page.goto: net::ERR_ABORTED at https://www.bing.com/search?q=site%3Afreelancermap.de%20%22Local%20SEO%22\nCall log:\n  - navigating to \"https://www.bing.com/search?q=site%3Afreelancermap.de%20%22Local%20SEO%22\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }

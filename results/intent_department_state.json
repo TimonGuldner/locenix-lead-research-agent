@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T23:58:54.234204+00:00",
+  "last_run_at": "2026-12-26T05:50:24.284167+00:00",
   "department_status": "ATTENTION",
   "next_agent": "browser_fallback",
   "reason": "browser_fallback reports unresolved errors and should be inspected before scaling.",
@@ -16,7 +16,7 @@
   "browser_fallback_added": 0,
   "browser_stale_removed": 0,
   "transport_errors_recovered": 0,
-  "learning_runs": 356,
+  "learning_runs": 357,
   "learning_queries": 5,
   "learning_sources": 32,
   "learning_boosted_queries": 5,

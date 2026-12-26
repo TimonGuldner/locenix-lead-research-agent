@@ -1,87 +1,7 @@
 {
-  "results": [
-    {
-      "lead_id": "zahnarzt dr. jörg burger & kollegen | zahnarztpraxis münchen maxvorstadt|muenchen|https://www.zahnarzt-burger.de/",
-      "company_name": "Zahnarzt Dr. Jörg Burger & Kollegen | Zahnarztpraxis München Maxvorstadt",
-      "industry": "Zahnarzt",
-      "city": "Muenchen",
-      "source_total_score": 89,
-      "source_lead_class": "B_LEAD",
-      "google_maps_url": "https://www.google.com/maps/place/Zahnarzt+Dr.+J%C3%B6rg+Burger+%26+Kollegen+%7C+Zahnarztpraxis+M%C3%BCnchen+Maxvorstadt/data=!4m7!3m6!1s0x479e75e4bae8cfe3:0x92b887fd2d18e4a6!8m2!3d48.147003!4d11.560193!16s%2Fg%2F1thwzf5c!19sChIJ48_ouuR1nkcRpuQYLf2HuJI?authuser=0&hl=de&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-      "website": "https://www.zahnarzt-burger.de/",
-      "maps_check": {
-        "maps_accessible": true,
-        "maps_profile_closed": false,
-        "maps_text_observed": true,
-        "posts_signal": "NOT_OBSERVED",
-        "photos_signal": "OBSERVED",
-        "booking_signal": "NOT_OBSERVED",
-        "website_link_observed": true,
-        "phone_observed": true,
-        "address_observed": true,
-        "maps_evidence": [
-          "Website link observed on Google Maps profile.",
-          "Phone action observed on Google Maps profile."
-        ]
-      },
-      "website_check": {
-        "website_accessible": true,
-        "website_final_url": "https://www.zahnarzt-burger.de/",
-        "booking_link": "https://www.zahnarzt-burger.de/termin-vereinbaren/",
-        "social_links": [
-          "http://www.facebook.com/zahnarzt.burger",
-          "http://instagram.com/zahnarzt.burger"
-        ],
-        "contact_page_observed": true,
-        "website_service_matches": [
-          "prophylaxe",
-          "bleaching",
-          "wurzelbehandlung"
-        ],
-        "website_evidence": [
-          "Online booking/appointment link observed on website.",
-          "Active social-link footprint observed (2 link(s)).",
-          "Contact/imprint page observed on website.",
-          "Public business email observed on company website/contact/imprint page."
-        ],
-        "email": "termine@zahnarzt-burger.de",
-        "email_source_url": "https://www.zahnarzt-burger.de/impressum/",
-        "email_verification_status": "PUBLICLY_OBSERVED",
-        "email_found_at": "2026-12-25T14:09:24.129219+00:00"
-      },
-      "deep_qa_decision": "FINAL_A",
-      "deep_qa_score": 96,
-      "deep_qa_verified_signals": [
-        {
-          "type": "digital_maturity_booking",
-          "proof": "Online booking/appointment link observed on website."
-        },
-        {
-          "type": "digital_maturity_social",
-          "proof": "Business website links to at least one social profile."
-        }
-      ],
-      "deep_qa_blockers": [],
-      "deep_qa_cautions": [
-        "Google review count is missing; never interpret this as zero."
-      ],
-      "primary_sales_angle_verified": "Online booking/appointment link observed on website.",
-      "proof": [
-        "Online booking/appointment link observed on website.",
-        "Business website links to at least one social profile."
-      ],
-      "email": "termine@zahnarzt-burger.de",
-      "email_source_url": "https://www.zahnarzt-burger.de/impressum/",
-      "email_verification_status": "PUBLICLY_OBSERVED",
-      "email_found_at": "2026-12-25T14:09:24.129219+00:00",
-      "airtable_ready": true,
-      "qa_date": "2026-12-25",
-      "qa_agent": "LOCENIX_DEEP_QA_AGENT_V2_EMAIL_REQUIRED",
-      "outreach_status": "NOT_CONTACTED"
-    }
-  ],
+  "results": [],
   "state": {
-    "runs": 98,
+    "runs": 99,
     "processed_ids": [
       "360°zahn - zahnarzt düsseldorf|duesseldorf|https://www.360gradzahn.de/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
       "aesthetik & kosmetikstudio hamburg|hamburg|https://www.instagram.com/aesthetik.studio.hamburg_/",
@@ -270,7 +190,7 @@
     ],
     "processed_count": 184,
     "remaining_eligible": 0,
-    "last_batch_count": 1,
+    "last_batch_count": 0,
     "final_a_total": 65,
     "final_b_total": 115,
     "email_ready_total": 52,

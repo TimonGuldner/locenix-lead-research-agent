@@ -1,7 +1,7 @@
 {
   "manager": "LOCENIX_GROWTH_MANAGER_V4_DAILY_OUTBOUND_ACCOUNTABILITY",
   "mode": "SUPERVISE_AND_DISPATCH",
-  "generated_at": "2026-12-27T13:04:21.073087+00:00",
+  "generated_at": "2026-12-27T18:27:12.964542+00:00",
   "department_status": "BLOCKED",
   "metrics": {
     "lead_count": 204,
@@ -12,7 +12,7 @@
     "research_unqa": 0,
     "maps_learning_available": true,
     "maps_learning_status": "PARTIAL",
-    "maps_learning_runs": 131,
+    "maps_learning_runs": 132,
     "maps_learning_evaluated": 204,
     "maps_learning_downstream_evidence": 184,
     "maps_learning_recommended_industry": "Tierarzt",
@@ -124,7 +124,7 @@
     "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
     "available": true,
     "status": "PARTIAL",
-    "learning_runs": 131,
+    "learning_runs": 132,
     "research_leads_evaluated": 204,
     "leads_with_downstream_evidence": 184,
     "recommended_industry": "Tierarzt",

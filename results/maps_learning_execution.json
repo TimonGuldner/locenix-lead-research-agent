@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 132,
-  "focus": "city_exploitation",
-  "exploration": false,
+  "learning_run_count": 133,
+  "focus": "exploration",
+  "exploration": true,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Muenchen"
+    "Hannover",
+    "Nuernberg",
+    "Bonn"
   ],
   "selected_industries": [
-    "Zahnarzt",
-    "Friseur",
-    "Physiotherapie"
+    "Nagelstudio"
   ],
   "selected_pairs": [
     {
-      "city": "Muenchen",
-      "industry": "Zahnarzt",
-      "query": "Zahnarzt Muenchen"
+      "city": "Hannover",
+      "industry": "Nagelstudio",
+      "query": "Nagelstudio Hannover"
     },
     {
-      "city": "Muenchen",
-      "industry": "Friseur",
-      "query": "Friseur Muenchen"
+      "city": "Nuernberg",
+      "industry": "Nagelstudio",
+      "query": "Nagelstudio Nuernberg"
     },
     {
-      "city": "Muenchen",
-      "industry": "Physiotherapie",
-      "query": "Physiotherapie Muenchen"
+      "city": "Bonn",
+      "industry": "Nagelstudio",
+      "query": "Nagelstudio Bonn"
     }
   ],
   "queries_per_run": 3

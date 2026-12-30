@@ -1,8 +1,8 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-  "last_run_at": "2026-12-27T13:33:04.953693+00:00",
+  "last_run_at": "2026-12-30T14:30:03.147435+00:00",
   "status": "PARTIAL",
-  "learning_run_count": 132,
+  "learning_run_count": 133,
   "research_leads_evaluated": 204,
   "leads_with_downstream_evidence": 184,
   "airtable_leads_deduped": 0,

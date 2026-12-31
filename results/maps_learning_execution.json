@@ -1,33 +1,33 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
   "status": "EXECUTED",
-  "learning_run_count": 133,
-  "focus": "exploration",
-  "exploration": true,
+  "learning_run_count": 134,
+  "focus": "city_exploitation",
+  "exploration": false,
   "exploration_share": 0.15,
   "selected_cities": [
-    "Hannover",
-    "Nuernberg",
-    "Bonn"
+    "Muenchen"
   ],
   "selected_industries": [
-    "Nagelstudio"
+    "Physiotherapie",
+    "Kosmetikstudio",
+    "Autowerkstatt"
   ],
   "selected_pairs": [
     {
-      "city": "Hannover",
-      "industry": "Nagelstudio",
-      "query": "Nagelstudio Hannover"
+      "city": "Muenchen",
+      "industry": "Physiotherapie",
+      "query": "Physiotherapie Muenchen"
     },
     {
-      "city": "Nuernberg",
-      "industry": "Nagelstudio",
-      "query": "Nagelstudio Nuernberg"
+      "city": "Muenchen",
+      "industry": "Kosmetikstudio",
+      "query": "Kosmetikstudio Muenchen"
     },
     {
-      "city": "Bonn",
-      "industry": "Nagelstudio",
-      "query": "Nagelstudio Bonn"
+      "city": "Muenchen",
+      "industry": "Autowerkstatt",
+      "query": "Autowerkstatt Muenchen"
     }
   ],
   "queries_per_run": 3

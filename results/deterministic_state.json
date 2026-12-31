@@ -1,12 +1,12 @@
 {
-  "query_cursor": 495,
-  "runs": 165,
-  "lead_count": 204,
+  "query_cursor": 498,
+  "runs": 166,
+  "lead_count": 206,
   "target_leads": 999999999,
-  "last_accepted": 0,
+  "last_accepted": 2,
   "last_inspected": 24,
   "complete": false,
-  "last_rejected": 24,
-  "a_leads": 47,
+  "last_rejected": 21,
+  "a_leads": 49,
   "b_leads": 126
 }

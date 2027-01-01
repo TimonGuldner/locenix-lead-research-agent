@@ -1,5 +1,5 @@
 {
-  "runs": 188,
+  "runs": 189,
   "processed_ids": [
     "360°zahn - zahnarzt düsseldorf|duesseldorf|https://www.360gradzahn.de/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
     "alldent zahnzentrum münchen ost|muenchen|https://www.alldent-zahnzentrum.de/",
@@ -7,7 +7,9 @@
     "an‘s lashes & nails - münchen|muenchen|https://ans-nails.com/",
     "as auto-service gmbh - kfz.-werkstatt köln - automacher|koeln|https://www.automacher.net/",
     "ats umzug münchen|muenchen|http://www.ats-umzug-muenchen.de/",
+    "auto münchen kfz-meisterbetrieb|muenchen|http://www.auto-muc.de/",
     "auto wenzel düsseldorf|duesseldorf|https://www.facebook.com/autowenzel/",
+    "auto-werkstatt ps works|muenchen|http://www.pswork-muc.de/",
     "barbershop am rudolfplatz - köln|koeln|https://www.friseur-am-rudolfplatz.de/",
     "bastgen berlin immobilien - makler in berlin mitte|berlin|https://www.bastgen-berlin.com/",
     "be beautiful | ästhetik & kosmetik hamburg|hamburg|https://www.bebeautiful.hamburg/",
@@ -144,12 +146,11 @@
     "zimmermann sanitär, heizung und umwelttechnik|berlin|https://www.zimmermann-installation.de/",
     "ästhetik hamburg|hamburg|https://aesthetikhamburg.de/"
   ],
-  "processed_count": 142,
-  "last_batch_count": 0,
+  "processed_count": 144,
+  "last_batch_count": 2,
   "remaining_eligible": 0,
-  "weak_visibility_total": 100,
+  "weak_visibility_total": 102,
   "email_gate_rejected_count": 38,
   "downstream_email_gate_violations": 0,
-  "email_gate_rule": "NO_RESEARCHED_PUBLIC_EMAIL_NO_VISIBILITY_ANALYSIS",
-  "legacy_visibility_rows_purged": 0
+  "email_gate_rule": "NO_RESEARCHED_PUBLIC_EMAIL_NO_VISIBILITY_ANALYSIS"
 }

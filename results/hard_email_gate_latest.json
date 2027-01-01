@@ -1,12 +1,12 @@
 {
   "state": {
     "agent": "LOCENIX_HARD_EMAIL_GATE_ENFORCER",
-    "last_run_at": "2027-01-01T09:43:23.968703+00:00",
+    "last_run_at": "2027-01-01T14:52:13.017352+00:00",
     "qualified_qa_total": 182,
     "downstream_email_qualified_total": 144,
     "email_missing_excluded_total": 38,
-    "visibility_rows_before": 142,
-    "visibility_rows_after": 142,
+    "visibility_rows_before": 144,
+    "visibility_rows_after": 144,
     "visibility_rows_purged_this_run": 0,
     "downstream_email_gate_violations": 0,
     "airtable_quarantine": {

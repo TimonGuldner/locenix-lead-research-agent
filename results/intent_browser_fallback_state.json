@@ -1,8 +1,8 @@
 {
   "agent": "AGENT_15A_BROWSER_FALLBACK",
-  "last_run_at": "2027-01-01T16:40:48.698084+00:00",
+  "last_run_at": "2027-01-01T23:35:01.486513+00:00",
   "status": "OK",
-  "signals_added": 0,
+  "signals_added": 1,
   "stale_signals_removed": 0,
   "pages_checked": 8,
   "blocked_pages": 0,

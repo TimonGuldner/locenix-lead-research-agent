@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:41:43.890959+00:00",
+  "generated_at": "2027-01-01T23:35:59.764562+00:00",
   "items": [
     {
       "signal_id": "intent-7e56262cde92330b",
@@ -570,6 +570,16 @@
       "draft": "Hallo, ich bin über deinen Beitrag auf upwork.com gestolpert. Du beschreibst dort sinngemäß: upwork.com\nhttps://www.upwork.com › freelance-jobs › apply › Local...\nLocal SEO & Google Business Profile Specialist - Freelance Job in ...\n\nWe’re looking for an experienced local SEO specialist to help launch and manage local business marketing assets for multiple …Mehr lesen\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
       "status": "DRAFTED",
       "prepared_at": "2026-12-21T23:01:25.255517+00:00"
+    },
+    {
+      "signal_id": "intent-a2cb0fb3f113f623",
+      "airtable_record_id": null,
+      "tier": "HOT",
+      "source": "de.wikipedia.org",
+      "source_url": "https://de.wikipedia.org/wiki/Google_Unternehmensprofil",
+      "draft": "Hallo, ich bin über deinen Beitrag auf de.wikipedia.org gestolpert. Du beschreibst dort sinngemäß: Wikipedia\nhttps://de.wikipedia.org › wiki › Google_Unternehmensprofil\nGoogle Unternehmensprofil – Wikipedia\n\nÜber Google Unternehmensprofil (vormals Google My Business) können die in Google Maps erscheinenden Informationen zu einem …\n\nFehlen: FreelancerMuss enthalten: Freelancer\n\nDas klingt nach einem Thema, bei dem Google Business Profile / lokale Sichtbarkeit direkt relevant sein kann. Wenn du möchtest, kann ich dir kostenlos einen kurzen Local Visibility Check machen und die wichtigsten Hebel kompakt zusammenfassen. Dann siehst du zuerst, ob überhaupt Potenzial da ist – ohne Verpflichtung.",
+      "status": "DRAFTED",
+      "prepared_at": "2027-01-01T23:35:59.764562+00:00"
     }
   ]
 }

@@ -1,43 +1,18 @@
 {
   "state": {
     "agent": "AGENT_15B_INTENT_QA",
-    "last_run_at": "2027-01-01T16:40:52.008573+00:00",
+    "last_run_at": "2027-01-01T23:35:05.376112+00:00",
     "pending": 0,
-    "hot": 53,
+    "hot": 54,
     "warm": 4,
     "watch": 0,
     "rejected": 4,
     "airtable_created": 0,
     "airtable_updated": 4,
     "quarantined": 4,
-    "errors": 54
+    "errors": 55
   },
   "qualified": [
-    {
-      "signal_id": "intent-b9faa1396e403481",
-      "source": "antonioblago.com",
-      "source_url": "https://www.antonioblago.com/de/local-seo-freelancer",
-      "title": "Local SEO & Local GEO Freelancer: Google Maps und KI-Suche",
-      "snippet": "antonioblago.com\nhttps://www.antonioblago.com › de › local-seo-freelancer\nLocal SEO & Local GEO Freelancer: Google Maps und KI-Suche\n\n2. Nov. 2026 · Deine Kunden suchen in Google Maps, in der lokalen Google-Suche und immer öfter direkt in ChatGPT oder Gemini …",
-      "query": "\"Google Business Profile\" German Local SEO freelancer job",
-      "raw_score": 4,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 2,
-        "active_intent_hits": 2,
-        "marketplace_listing": false
-      },
-      "detected_at": "2026-11-23T20:15:08.465630+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true,
-      "tier": "HOT",
-      "intent_score": 100,
-      "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
-      "airtable_record_id": null,
-      "airtable_error": "HTTP Error 422: Unprocessable Entity"
-    },
     {
       "signal_id": "intent-2c0efdf28f300242",
       "source": "freelancer.com",
@@ -59,7 +34,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -84,7 +59,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -109,7 +84,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -134,7 +109,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -159,7 +134,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -184,7 +159,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -209,7 +184,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -234,7 +209,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -259,7 +234,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -284,7 +259,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -309,7 +284,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -334,7 +309,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -359,7 +334,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -384,7 +359,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -409,7 +384,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -434,7 +409,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -459,7 +434,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -484,7 +459,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -509,7 +484,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -534,7 +509,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -559,7 +534,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -584,7 +559,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -609,7 +584,7 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     },
@@ -634,7 +609,32 @@
       "tier": "HOT",
       "intent_score": 100,
       "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
-      "qa_at": "2027-01-01T16:40:52.008573+00:00",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
+      "airtable_record_id": null,
+      "airtable_error": "HTTP Error 422: Unprocessable Entity"
+    },
+    {
+      "signal_id": "intent-a2cb0fb3f113f623",
+      "source": "de.wikipedia.org",
+      "source_url": "https://de.wikipedia.org/wiki/Google_Unternehmensprofil",
+      "title": "Google Unternehmensprofil – Wikipedia",
+      "snippet": "Wikipedia\nhttps://de.wikipedia.org › wiki › Google_Unternehmensprofil\nGoogle Unternehmensprofil – Wikipedia\n\nÜber Google Unternehmensprofil (vormals Google My Business) können die in Google Maps erscheinenden Informationen zu einem …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
+      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
+      "raw_score": 3,
+      "provider": "cloud_browser_bing",
+      "intent_evidence": {
+        "relevance_hits": 2,
+        "active_intent_hits": 1,
+        "marketplace_listing": false
+      },
+      "detected_at": "2027-01-01T23:35:01.486513+00:00",
+      "review_status": "PENDING_QA",
+      "department": "intent_opportunity_acquisition",
+      "browser_fallback": true,
+      "tier": "HOT",
+      "intent_score": 100,
+      "qa_reason": "Active demand/search language plus LOCENIX-relevant local visibility terms.",
+      "qa_at": "2027-01-01T23:35:05.376112+00:00",
       "airtable_record_id": null,
       "airtable_error": "HTTP Error 422: Unprocessable Entity"
     }

@@ -1,99 +1,7 @@
 {
-  "results": [
-    {
-      "lead_id": "auto-werkstatt ps works|muenchen|http://www.pswork-muc.de/",
-      "company_name": "Auto-Werkstatt PS Works",
-      "industry": "Autowerkstatt",
-      "city": "Muenchen",
-      "email": "info@pswork-muc.de",
-      "email_verification_status": "PUBLICLY_OBSERVED",
-      "deep_qa_decision": "FINAL_A",
-      "deep_qa_score": 96,
-      "visibility_tests": [
-        {
-          "query": "Autowerkstatt Muenchen",
-          "status": "OBSERVED",
-          "observed_position": 3,
-          "results_checked": 11,
-          "competitors_ahead": [
-            "Rudolf Dvorak GmbH",
-            "Auto Service Can"
-          ],
-          "evidence": "Business observed at position 3 among the first 11 Maps results returned in this run."
-        },
-        {
-          "query": "Autowerkstatt in Muenchen",
-          "status": "OBSERVED",
-          "observed_position": 6,
-          "results_checked": 11,
-          "competitors_ahead": [
-            "Auto München Kfz-Meisterbetrieb",
-            "Auto Service Can",
-            "Rudolf Dvorak GmbH",
-            "KFZ-Werkstatt Mahdi",
-            "Dein Kfz-Profi - Taner Yilmaz"
-          ],
-          "evidence": "Business observed at position 6 among the first 11 Maps results returned in this run."
-        }
-      ],
-      "weak_visibility_observed": true,
-      "visibility_opportunity_score": 1,
-      "visibility_evidence": [
-        "Business observed at position 3 among the first 11 Maps results returned in this run.",
-        "Business observed at position 6 among the first 11 Maps results returned in this run."
-      ],
-      "visibility_date": "2027-01-01",
-      "visibility_agent": "LOCENIX_MAPS_VISIBILITY_AGENT_V2_EMAIL_GATE",
-      "claim_scope": "Observed search-result positions only; no universal or persistent ranking claim.",
-      "outreach_status": "NOT_CONTACTED"
-    },
-    {
-      "lead_id": "auto münchen kfz-meisterbetrieb|muenchen|http://www.auto-muc.de/",
-      "company_name": "Auto München Kfz-Meisterbetrieb",
-      "industry": "Autowerkstatt",
-      "city": "Muenchen",
-      "email": "info@auto-muc.de",
-      "email_verification_status": "PUBLICLY_OBSERVED",
-      "deep_qa_decision": "FINAL_B",
-      "deep_qa_score": 94,
-      "visibility_tests": [
-        {
-          "query": "Autowerkstatt Muenchen",
-          "status": "NOT_OBSERVED_IN_CHECKED_RESULTS",
-          "observed_position": null,
-          "results_checked": 11,
-          "competitors_ahead": [
-            "Rudolf Dvorak GmbH",
-            "Auto Service Can",
-            "Auto-Werkstatt PS Works",
-            "Gorans Werkstatt GmbH & Co. KG in München",
-            "My-Carservice - Automotive Meisterbetrieb"
-          ],
-          "evidence": "Business was not observed among the first 11 Maps results returned in this run. This is not a universal ranking claim."
-        },
-        {
-          "query": "Autowerkstatt in Muenchen",
-          "status": "OBSERVED",
-          "observed_position": 1,
-          "results_checked": 11,
-          "competitors_ahead": [],
-          "evidence": "Business observed at position 1 among the first 11 Maps results returned in this run."
-        }
-      ],
-      "weak_visibility_observed": true,
-      "visibility_opportunity_score": 10,
-      "visibility_evidence": [
-        "Business was not observed among the first 11 Maps results returned in this run. This is not a universal ranking claim.",
-        "Business observed at position 1 among the first 11 Maps results returned in this run."
-      ],
-      "visibility_date": "2027-01-01",
-      "visibility_agent": "LOCENIX_MAPS_VISIBILITY_AGENT_V2_EMAIL_GATE",
-      "claim_scope": "Observed search-result positions only; no universal or persistent ranking claim.",
-      "outreach_status": "NOT_CONTACTED"
-    }
-  ],
+  "results": [],
   "state": {
-    "runs": 189,
+    "runs": 190,
     "processed_ids": [
       "360°zahn - zahnarzt düsseldorf|duesseldorf|https://www.360gradzahn.de/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
       "alldent zahnzentrum münchen ost|muenchen|https://www.alldent-zahnzentrum.de/",
@@ -241,7 +149,7 @@
       "ästhetik hamburg|hamburg|https://aesthetikhamburg.de/"
     ],
     "processed_count": 144,
-    "last_batch_count": 2,
+    "last_batch_count": 0,
     "remaining_eligible": 0,
     "weak_visibility_total": 102,
     "email_gate_rejected_count": 38,

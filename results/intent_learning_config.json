@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-  "generated_at": "2027-01-02T06:06:48.838904+00:00",
-  "learning_run_count": 380,
+  "generated_at": "2027-01-02T13:40:40.365831+00:00",
+  "learning_run_count": 381,
   "mode": "SAFE_OUTCOME_LEARNING",
   "principle": "Learn source/query/provider priorities from measured outcomes; never rewrite executable code autonomously.",
   "query_weights": {

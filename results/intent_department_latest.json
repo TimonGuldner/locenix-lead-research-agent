@@ -1,7 +1,7 @@
 {
   "agent": "AGENT_15_INTENT_OPPORTUNITY_HEAD",
   "parent": "AGENT_0_LOCENIX_CEO",
-  "generated_at": "2027-01-02T06:06:56.008640+00:00",
+  "generated_at": "2027-01-02T13:40:54.703656+00:00",
   "department_status": "ATTENTION",
   "next_agent": "intent_qa",
   "reason": "intent_qa reports unresolved errors and should be inspected before scaling.",
@@ -19,7 +19,7 @@
     "browser_fallback_added": 0,
     "browser_stale_removed": 0,
     "transport_errors_recovered": 0,
-    "learning_runs": 380,
+    "learning_runs": 381,
     "learning_queries": 5,
     "learning_sources": 33,
     "learning_boosted_queries": 5,
@@ -31,7 +31,7 @@
   "children": {
     "intent_scout": {
       "agent": "AGENT_15A_INTENT_SCOUT",
-      "last_run_at": "2027-01-02T06:06:23.119973+00:00",
+      "last_run_at": "2027-01-02T13:40:00.904326+00:00",
       "signals_found": 58,
       "new_signals": 0,
       "unreviewed": 58,
@@ -87,7 +87,7 @@
     },
     "browser_fallback": {
       "agent": "AGENT_15A_BROWSER_FALLBACK",
-      "last_run_at": "2027-01-02T06:06:24.097044+00:00",
+      "last_run_at": "2027-01-02T13:40:01.453740+00:00",
       "status": "OK",
       "signals_added": 0,
       "stale_signals_removed": 0,
@@ -101,7 +101,7 @@
     },
     "intent_qa": {
       "agent": "AGENT_15B_INTENT_QA",
-      "last_run_at": "2027-01-02T06:06:26.695229+00:00",
+      "last_run_at": "2027-01-02T13:40:12.569423+00:00",
       "pending": 0,
       "hot": 54,
       "warm": 4,
@@ -115,7 +115,7 @@
     "platform_access": {},
     "intent_response": {
       "agent": "AGENT_15D_INTENT_RESPONSE",
-      "last_run_at": "2027-01-02T06:06:48.782348+00:00",
+      "last_run_at": "2027-01-02T13:40:40.300691+00:00",
       "prepared": 58,
       "new_prepared": 0,
       "pending": 0,
@@ -126,9 +126,9 @@
     "intent_conversation": {},
     "intent_learning": {
       "agent": "AGENT_15F_LEARNING_OPTIMIZER",
-      "last_run_at": "2027-01-02T06:06:48.838904+00:00",
+      "last_run_at": "2027-01-02T13:40:40.365831+00:00",
       "status": "OK",
-      "learning_run_count": 380,
+      "learning_run_count": 381,
       "evaluated_opportunities": 58,
       "queries_learned": 5,
       "sources_learned": 33,

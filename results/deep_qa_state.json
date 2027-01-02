@@ -194,5 +194,9 @@
   "final_a_total": 66,
   "final_b_total": 116,
   "email_ready_total": 53,
-  "email_missing_total": 38
+  "email_missing_total": 38,
+  "email_gate_qualified_total": 144,
+  "email_missing_excluded_total": 38,
+  "downstream_eligible_total": 144,
+  "email_gate_rule": "FINAL_A_OR_B_REQUIRES_RESEARCHED_PUBLIC_EMAIL_FOR_ANY_DOWNSTREAM_HANDOFF"
 }

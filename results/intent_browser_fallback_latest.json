@@ -1,9 +1,9 @@
 {
   "state": {
     "agent": "AGENT_15A_BROWSER_FALLBACK",
-    "last_run_at": "2027-01-01T23:35:01.486513+00:00",
+    "last_run_at": "2027-01-02T06:06:24.097044+00:00",
     "status": "OK",
-    "signals_added": 1,
+    "signals_added": 0,
     "stale_signals_removed": 0,
     "pages_checked": 8,
     "blocked_pages": 0,
@@ -23,27 +23,7 @@
     "site:freelancermap.de \"Local SEO\"",
     "site:reddit.com \"Google Unternehmensprofil\" Deutschland"
   ],
-  "added": [
-    {
-      "signal_id": "intent-a2cb0fb3f113f623",
-      "source": "de.wikipedia.org",
-      "source_url": "https://de.wikipedia.org/wiki/Google_Unternehmensprofil",
-      "title": "Google Unternehmensprofil – Wikipedia",
-      "snippet": "Wikipedia\nhttps://de.wikipedia.org › wiki › Google_Unternehmensprofil\nGoogle Unternehmensprofil – Wikipedia\n\nÜber Google Unternehmensprofil (vormals Google My Business) können die in Google Maps erscheinenden Informationen zu einem …\n\nFehlen: FreelancerMuss enthalten: Freelancer",
-      "query": "\"Google Unternehmensprofil\" Freelancer Deutschland",
-      "raw_score": 3,
-      "provider": "cloud_browser_bing",
-      "intent_evidence": {
-        "relevance_hits": 2,
-        "active_intent_hits": 1,
-        "marketplace_listing": false
-      },
-      "detected_at": "2027-01-01T23:35:01.486513+00:00",
-      "review_status": "PENDING_QA",
-      "department": "intent_opportunity_acquisition",
-      "browser_fallback": true
-    }
-  ],
+  "added": [],
   "blockers": [],
   "errors": []
 }

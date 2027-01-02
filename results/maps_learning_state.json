@@ -1,19 +1,17 @@
 {
   "agent": "AGENT_4L_MAPS_RESEARCH_LEARNING_OPTIMIZER",
-  "last_run_at": "2026-12-31T14:42:01.064120+00:00",
-  "status": "PARTIAL",
-  "learning_run_count": 134,
-  "research_leads_evaluated": 204,
-  "leads_with_downstream_evidence": 184,
-  "airtable_leads_deduped": 0,
+  "last_run_at": "2027-01-02T13:52:24.239741+00:00",
+  "status": "OK",
+  "learning_run_count": 135,
+  "research_leads_evaluated": 206,
+  "leads_with_downstream_evidence": 186,
+  "airtable_leads_deduped": 62,
   "industries_learned": 21,
   "cities_learned": 31,
   "pairs_learned": 82,
-  "recommended_industry": "Tierarzt",
+  "recommended_industry": "Zahnarzt",
   "recommended_city": "Muenchen",
   "exploration_share": 0.15,
-  "errors": 1,
-  "error_details": [
-    "airtable:HTTPError"
-  ]
+  "errors": 0,
+  "error_details": []
 }
